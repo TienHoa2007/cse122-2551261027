@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  background-color: #f0f2f5;
+  color: #222222;
+  padding: 30px 16px;
+}
+
+/* Khung trang chính */
+.khung-km {
+  width: 860px;
+  height: 590px;
+  max-width: 100%;
+  margin: 0 auto;
+  background-color: #ffffff;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Dải tiêu đề chính */
+.khung-km header {
+  background-color: #c8102e;
+  color: #ffffff;
+  padding: 14px;
+  text-align: center;
+}
+
+.khung-km header h1 {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* Dải tiêu đề phụ */
+.dai-phu {
+  background-color: #fbe3e8;
+  color: #c8102e;
+  font-weight: 700;
+  padding: 7px;
+  text-align: center;
+  font-size: 15px;
+}
+
+.dai-phu h2 {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.vach {
+  height: 300px;
+  background: #cccccc;
+}
+/* Phần thân chia 2 cột bằng CSS Grid có vạch ngăn 1px ở giữa */
+.noi-dung {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  gap: 24px;
+  padding: 24px 28px 32px;
+}
+
+/* Đường kẻ phân cách dọc ở cột giữa (1px) */
+.vach-ngan {
+  background-color: #dddddd;
+}
+
+/* Căn nội dung cột trái xuống dưới */
+.cot-trai {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  margin-top: 300px;
+}
+
+/* Ảnh sản phẩm nổi ở góc phải trên cột 1 */
+.anh {
+  float: right;
+  width: 165px;
+  margin: 0 0 12px 16px;
+}
+
+/* Tiêu đề từng mục */
+.tieu-de-muc {
+  color: #c8102e;
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.tieu-de-muc::before {
+  font-weight: 400;
+}
+
+/* Danh sách nội dung */
+.noi-dung ul {
+  padding-left: 20px;
+  margin-bottom: 18px;
+}
+
+.noi-dung li {
+  margin-bottom: 6px;
+}
