@@ -16,7 +16,6 @@ body {
 /* Khung trang chính */
 .khung-km {
   width: 860px;
-  height: 590px;
   max-width: 100%;
   margin: 0 auto;
   background-color: #ffffff;
@@ -51,10 +50,11 @@ body {
   font-weight: 700;
 }
 
+/* Đường kẻ phân cách dọc ở cột giữa (1px) */
 .vach {
-  height: 300px;
-  background: #cccccc;
+  background-color: #dddddd;
 }
+
 /* Phần thân chia 2 cột bằng CSS Grid có vạch ngăn 1px ở giữa */
 .noi-dung {
   display: grid;
@@ -63,17 +63,9 @@ body {
   padding: 24px 28px 32px;
 }
 
-/* Đường kẻ phân cách dọc ở cột giữa (1px) */
-.vach-ngan {
-  background-color: #dddddd;
-}
-
-/* Căn nội dung cột trái xuống dưới */
+/* Đẩy nội dung cột trái xuống một khoảng vừa phải */
 .cot-trai {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  margin-top: 300px;
+  margin-top: 180px;
 }
 
 /* Ảnh sản phẩm nổi ở góc phải trên cột 1 */
@@ -89,10 +81,6 @@ body {
   font-size: 15px;
   font-weight: 700;
   margin-bottom: 8px;
-}
-
-.tieu-de-muc::before {
-  font-weight: 400;
 }
 
 /* Danh sách nội dung */
