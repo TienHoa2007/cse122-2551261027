@@ -13,13 +13,17 @@ Mỗi thư mục `exXX` tương ứng với một bài tập riêng biệt, thư
 - `images/` — Hình ảnh sử dụng trong bài (nếu có)
 
 ### Danh sách bài tập hiện có
-- `ex01` – `ex07`: Các bài tập thực hành HTML & CSS cơ bản
+- `ex01` – `ex08`: Các bài tập thực hành HTML & CSS cơ bản
 
 ### Minh họa kết quả
 
 **Bài tập `ex07` — Double Rich**
 
 ![Kết quả ex07](docs/ex07.png)
+
+**Bài tập `ex08` — Ai? Cái gì? Ở đâu? ...**
+
+![Kết quả ex08](docs/ex08.png)
 
 ## Cách xem bài tập
 
