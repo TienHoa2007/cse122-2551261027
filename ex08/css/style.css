@@ -1,3 +1,15 @@
+:root {
+  --color-primary: #1668c1;
+  --color-bg-page: #eef2f8;
+  --color-bg-card: #ffffff;
+  --color-bg-sidebar: #f5f8fd;
+  --color-border-sidebar: #dde5f0;
+  --color-border-article: #e8edf5;
+  --color-text: #222222;
+  --color-text-muted: #777777;
+  --color-text-inverse: #ffffff;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -10,8 +22,8 @@ html {
 
 body {
   font-family: Arial, Helvetica, sans-serif;
-  background: #eef2f8;
-  color: #222;
+  background: var(--color-bg-page);
+  color: var(--color-text);
   padding: 20px;
 }
 
@@ -19,15 +31,15 @@ body {
 .container {
   max-width: 960px;
   margin: 0 auto;
-  background: #fff;
+  background: var(--color-bg-card);
 }
 
 header {
   padding: 14px 20px;
-  border-bottom: 3px solid #1668c1;
+  border-bottom: 3px solid var(--color-primary);
 }
 header h1 {
-  color: #1668c1;
+  color: var(--color-primary);
   font-size: 24px;
 }
 
@@ -39,13 +51,13 @@ header h1 {
 
 /* ===== MENU BÊN TRÁI ===== */
 nav {
-  background: #f5f8fd;
-  border-right: 1px solid #dde5f0;
+  background: var(--color-bg-sidebar);
+  border-right: 1px solid var(--color-border-sidebar);
   padding: 16px 14px;
 }
 nav h2 {
   font-size: 11px;
-  color: #777;
+  color: var(--color-text-muted);
   text-transform: uppercase;
   letter-spacing: 1px;
   margin-bottom: 10px;
@@ -57,7 +69,7 @@ nav li {
   margin-bottom: 8px;
 }
 nav a {
-  color: #1668c1;
+  color: var(--color-primary);
   text-decoration: none;
   font-size: 14px;
 }
@@ -76,8 +88,8 @@ section {
 
 /* Thanh tiêu đề chuyên mục: nền xanh, chữ trắng */
 section h2 {
-  background: #1668c1;
-  color: #fff;
+  background: var(--color-primary);
+  color: var(--color-text-inverse);
   font-size: 15px;
   font-weight: normal;
   padding: 8px 12px;
@@ -91,10 +103,10 @@ article {
   align-items: flex-start;
   gap: 16px;
   padding: 14px 0;
-  border-bottom: 1px solid #e8edf5;
+  border-bottom: 1px solid var(--color-border-article);
 }
 article h3 {
-  color: #1668c1;
+  color: var(--color-primary);
   font-size: 14px;
   margin-bottom: 6px;
 }
@@ -116,6 +128,6 @@ article img {
   text-align: right;
   margin-top: 8px;
   font-size: 12px;
-  color: #1668c1;
+  color: var(--color-primary);
   text-decoration: none;
 }
