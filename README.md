@@ -15,6 +15,12 @@ Mỗi thư mục `exXX` tương ứng với một bài tập riêng biệt, thư
 ### Danh sách bài tập hiện có
 - `ex01` – `ex07`: Các bài tập thực hành HTML & CSS cơ bản
 
+### Minh họa kết quả
+
+**Bài tập `ex07` — Double Rich**
+
+![Kết quả ex07](docs/ex07.png)
+
 ## Cách xem bài tập
 
 Mở trực tiếp file `index.html` trong từng thư mục bằng trình duyệt web, hoặc sử dụng extension **Live Server** trong VS Code.
