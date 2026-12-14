@@ -50,6 +50,19 @@ body {
 .cv-section:last-child {
   margin-bottom: 0;
 }
+/* ===== Avatar chữ tròn ===== */
+.avatar {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 16px;
+  border: 2px solid; /* viền tạm để thấy hình tròn khi chưa tô màu */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  font-weight: 700;
+}
 
 /* ===== Header hồ sơ ===== */
 .profile-name {
