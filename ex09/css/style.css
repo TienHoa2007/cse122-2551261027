@@ -134,3 +134,21 @@ body {
 .profile-links a {
   color: #1565c0;
 }
+/* ===== Responsive: điện thoại ===== */
+@media (max-width: 640px) {
+  body {
+    padding: 16px;
+  }
+
+  .cv-card {
+    grid-template-columns: 1fr;
+  }
+
+  .col-left {
+    text-align: center;
+  }
+
+  .col-right {
+    padding: 24px 20px;
+  }
+}
