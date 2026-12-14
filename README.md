@@ -5,6 +5,23 @@ Repository lưu trữ các bài tập thực hành môn **CSE122** (Thiết kế
 - **Mã sinh viên:** `2551261027`
 - **GitHub:** [TienHoa2007/cse122-2551261027](https://github.com/TienHoa2007/cse122-2551261027)
 
+## Installation
+
+Dự án là các trang HTML/CSS tĩnh, không cần cài thêm thư viện. Clone repository:
+
+```bash
+git clone https://github.com/TienHoa2007/cse122-2551261027.git
+cd cse122-2551261027
+```
+
+Để chạy bằng web server cục bộ (cần cài Python 3), thực hiện:
+
+```bash
+py -m http.server 8000
+```
+
+Mở [http://localhost:8000/ex01/](http://localhost:8000/ex01/) trong trình duyệt. Đổi `ex01` thành thư mục bài tập muốn xem. Dừng server bằng `Ctrl+C`.
+
 ## Cấu trúc thư mục
 
 Mỗi thư mục `exXX` tương ứng với một bài tập riêng biệt, thường bao gồm:
