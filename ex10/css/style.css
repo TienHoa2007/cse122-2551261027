@@ -71,3 +71,43 @@ textarea {
 textarea {
   resize: vertical;
 }
+
+.dong-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.dong-checkbox label {
+  display: inline;
+  margin: 0;
+  font-weight: normal;
+}
+
+.nhom-nut {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  padding: 11px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.nut-gui {
+  background: #0f766e;
+  color: #ffffff;
+}
+
+.nut-reset {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+button:hover {
+  opacity: 0.85;
+}
