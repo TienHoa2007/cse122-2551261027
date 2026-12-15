@@ -111,3 +111,24 @@ button {
 button:hover {
   opacity: 0.85;
 }
+
+@media (max-width: 600px) {
+  .dong-2-cot {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .the-form header,
+  form {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .nhom-nut {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+}
