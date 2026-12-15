@@ -8,3 +8,12 @@ body {
   background: #f1f5f9;
   color: #334155;
 }
+
+.the-form {
+  max-width: 660px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
