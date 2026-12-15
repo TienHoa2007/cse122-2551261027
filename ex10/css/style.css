@@ -17,3 +17,19 @@ body {
   overflow: hidden;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
 }
+
+.the-form header {
+  background: #0f766e;
+  color: #ffffff;
+  padding: 20px 26px;
+}
+
+.the-form header h1 {
+  margin: 0 0 6px;
+  font-size: 26px;
+}
+
+.the-form header p {
+  margin: 0;
+  font-size: 15px;
+}
