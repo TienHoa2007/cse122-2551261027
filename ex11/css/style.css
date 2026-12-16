@@ -50,3 +50,15 @@ figcaption {
   font-size: 13px;
   color: #94a3b8;
 }
+
+@media (max-width: 800px) {
+  .luoi-anh {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .luoi-anh {
+    grid-template-columns: 1fr;
+  }
+}
