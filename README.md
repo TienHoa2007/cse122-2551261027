@@ -30,7 +30,7 @@ Mỗi thư mục `exXX` tương ứng với một bài tập riêng biệt, thư
 - `images/` — Hình ảnh sử dụng trong bài (nếu có)
 
 ### Danh sách bài tập hiện có
-- `ex01` – `ex10`: Các bài tập thực hành HTML & CSS cơ bản
+- `ex01` – `ex11`: Các bài tập thực hành HTML & CSS cơ bản
 
 ### Minh họa kết quả
 
@@ -49,6 +49,10 @@ Mỗi thư mục `exXX` tương ứng với một bài tập riêng biệt, thư
 **Bài tập `ex10` — Biểu mẫu liên hệ khách hàng**
 
 ![Kết quả ex10](docs/ex10.png)
+
+**Bài tập `ex11` — Thư viện ảnh Việt Nam**
+
+![Kết quả ex11](docs/ex11.png)
 
 ## Cách xem bài tập
 
