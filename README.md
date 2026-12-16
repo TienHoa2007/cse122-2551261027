@@ -52,7 +52,7 @@ Mỗi thư mục `exXX` tương ứng với một bài tập riêng biệt, thư
 
 **Bài tập `ex11` — Thư viện ảnh Việt Nam**
 
-![Kết quả ex11](dóc/ex11.png)
+![Kết quả ex11](docs/ex11.png)
 
 ## Cách xem bài tập
 
