@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>In lịch Vạn Niên</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="khung-bai">
+        <header>
+            <h1 class="an-tieu-de">In lịch vạn niên</h1>
+        </header>
+
+        <div class="to-lich" id="ket-qua" aria-live="polite">
+            <div class="nam"></div>
+            <div class="thang"></div>
+            <div class="ngay"></div>
+            <div class="thu"></div>
+        </div>
+
+        <p class="chao" id="loi-chao"></p>
+
+        <form id="form-lich">
+            <label>Ngày
+                <input type="number" id="nhap-ngay" min="1" max="31" required>
+            </label>
+            <label>Tháng
+                <input type="number" id="nhap-thang" min="1" max="12" required>
+            </label>
+            <label>Năm
+                <input type="number" id="nhap-nam" min="1900" max="2100" required>
+            </label>
+            <button type="submit">In lịch</button>
+        </form>
+
+        <p id="thong-bao-loi" class="loi" role="alert"></p>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
