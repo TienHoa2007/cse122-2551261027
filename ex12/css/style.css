@@ -39,3 +39,15 @@ body {
     overflow: hidden;
     clip: rect(0 0 0 0);
 }
+
+.to-lich {
+    border: 1px solid var(--border-color);
+    background: var(--calendar-background);
+    text-align: center;
+    padding: 16px;
+    border-radius: 8px;
+}
+.nam   { color: var(--red);  font-size: 14px; }
+.thang { color: var(--blue); font-size: 18px; }
+.ngay  { color: var(--red);  font-size: 52px; font-weight: bold; }
+.thu   { color: var(--blue); font-size: 18px; }
