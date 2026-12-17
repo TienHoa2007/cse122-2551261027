@@ -51,3 +51,11 @@ body {
 .thang { color: var(--blue); font-size: 18px; }
 .ngay  { color: var(--red);  font-size: 52px; font-weight: bold; }
 .thu   { color: var(--blue); font-size: 18px; }
+
+.chao {
+  color: var(--red);
+  font-size: 17px;
+  font-style: italic;
+  text-align: center;
+  margin: 16px 0;
+}
