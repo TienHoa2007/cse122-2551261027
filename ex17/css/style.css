@@ -74,3 +74,13 @@ input:focus-visible {
   outline: 2px solid var(--primary-color);
   outline-offset: 2px;
 }
+
+input.loi {
+  border: 2px solid var(--red);
+  background: var(--bg-red);
+}
+
+input.ok {
+  border: 2px solid var(--green);
+  background: var(--bg-input);
+}
