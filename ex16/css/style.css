@@ -99,3 +99,36 @@ header p {
 .thanh-nhap button:hover {
     opacity: 0.9;
 }
+
+.khu-danh-sach {
+  padding: 8px 24px;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 0;
+    border-bottom: 1px dashed var(--border-row);
+    cursor: pointer;
+}
+
+li:last-child {
+    border-bottom: none;
+}
+
+.o-kiem {
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    border: 2px solid var(--purple-border);
+    border-radius: 6px;
+}
+
+.ten-viec {
+    flex: 1;
+}
