@@ -94,3 +94,10 @@ body {
     cursor: pointer;
 }
 #form-lich button:hover { background: #37474F; }
+
+.loi {
+    color: var(--red);
+    text-align: center;
+    margin: 8px 0 0;
+    min-height: 1em;
+}
