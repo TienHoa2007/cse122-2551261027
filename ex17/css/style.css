@@ -1,0 +1,49 @@
+:root {
+  --bg-page: #fff7ed;
+  --bg-card: #ffffff;
+  --border-card: #fed7aa;
+  --primary-color: #c2410c;
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --bg-input: #ffffff;
+  --border-input: #cbd5e1;
+  --red: #dc2626;
+  --bg-red: #fef2f2;
+  --green: #16a34a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  background: var(--bg-page);
+  color: var(--text-primary);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.the-dk {
+  width: 100%;
+  max-width: 560px;
+  padding: 28px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: 12px;
+}
+
+h1 {
+  margin: 0 0 4px;
+  color: var(--primary-color);
+}
+
+header p {
+  margin: 0 0 20px;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
