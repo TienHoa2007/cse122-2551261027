@@ -44,3 +44,58 @@ main {
     overflow: hidden;
     box-shadow: 0 14px 34px var(--shadow);
 }
+
+header {
+    background: var(--purple);
+    color: var(--text-on-purple);
+    padding: 18px 24px;
+}
+
+header h1 {
+    font-size: 1.5rem;
+}
+
+header p {
+    font-size: 0.9rem;
+    margin-top: 4px;
+    opacity: 0.9;
+}
+
+.khu-nhap {
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--border-row);
+}
+
+.thanh-nhap {
+    display: flex;
+    gap: 12px;
+}
+
+.thanh-nhap input {
+    flex: 1;
+    padding: 12px 16px;
+    font-size: 1rem;
+    color: var(--text-primary);
+    background: var(--bg-card);
+    border: 1px solid var(--border-input);
+    border-radius: 8px;
+}
+
+.thanh-nhap input:focus {
+    outline: 2px solid var(--purple);
+    border-color: transparent;
+}
+
+.thanh-nhap button {
+    padding: 0 22px;
+    font-size: 1rem;
+    color: var(--text-on-purple);
+    background: var(--purple);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.thanh-nhap button:hover {
+    opacity: 0.9;
+}
