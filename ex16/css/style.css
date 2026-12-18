@@ -132,3 +132,38 @@ li:last-child {
 .ten-viec {
     flex: 1;
 }
+
+li.done .o-kiem {
+    background: var(--purple);
+    border-color: var(--purple);
+}
+
+li.done .ten-viec {
+    text-decoration: line-through;
+    color: var(--text-done);
+}
+
+.nut-xoa {
+    padding: 5px 12px;
+    font-size: 0.9rem;
+    color: var(--text-delete);
+    background: var(--bg-delete);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.chan-trang {
+    padding: 14px 24px;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    border-top: 1px solid var(--border-row);
+}
+
+.an-nhan {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+}
