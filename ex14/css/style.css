@@ -44,3 +44,49 @@ header h1 {
   border-bottom: 1px solid var(--border-color);
 }
 
+.luoi-ky-quan {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  padding: 20px 24px;
+}
+
+.the {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.the img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-bottom: 3px solid var(--dark-green);
+}
+
+.noi-dung {
+  padding: 10px 12px;
+}
+.noi-dung h2 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+  color: var(--lead-text);
+}
+.noi-dung p {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --lead-text: #a5d6a7;
+        --border-color: #3a443a;
+        --page-bg: #121612;
+        --card-bg: #1e251e;
+        --text-color: #e6ebe6;
+    }
+}
