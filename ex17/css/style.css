@@ -47,3 +47,30 @@ header p {
   color: var(--text-secondary);
   font-size: 14px;
 }
+
+.truong {
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  color: var(--text-primary);
+  background: var(--bg-input);
+  border: 2px solid var(--border-input);
+  border-radius: 8px;
+  outline: none;
+}
+
+input:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
