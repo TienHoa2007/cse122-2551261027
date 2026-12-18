@@ -46,3 +46,42 @@ body {
   gap: 12px;
 }
 
+.may-tinh {
+  width: 320px;
+  max-width: 100%;
+  padding: 16px;
+  background: var(--calc-body);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.man-hinh {
+  margin-bottom: 16px;
+  padding: 12px 16px;
+  background: var(--screen-bg);
+  color: var(--screen-text);
+  font-family: monospace;
+  text-align: right;
+  border-radius: 10px;
+}
+
+.phep-tinh {
+  min-height: 22px;
+  font-size: 16px;
+  opacity: 0.75;
+  overflow-wrap: anywhere;
+}
+
+.ket-qua {
+  font-size: 34px;
+  font-weight: 700;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.ban-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--gap);
+}
+
