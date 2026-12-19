@@ -73,3 +73,72 @@ function tinh(chuoi) {
   return Number(kq.toFixed(10));
 }
 
+function capNhat() {
+  phepTinhEl.textContent = bieuThuc;
+  if (bieuThuc === '') {
+    ketQuaEl.textContent = '0';
+    return;
+  }
+  try {
+    ketQuaEl.textContent = tinh(bieuThuc);
+  } catch {}
+}
+
+function themKyTu(ky) {
+  const cuoi = bieuThuc.slice(-1);
+  const laToanTu = TOAN_TU.includes(ky);
+
+  if (daTinh) {
+    if (!laToanTu && ky !== '%') bieuThuc = '';
+    daTinh = false;
+  }
+
+  if (laToanTu && TOAN_TU.includes(cuoi)) {
+    bieuThuc = bieuThuc.slice(0, -1) + ky;
+  } else if (laToanTu && bieuThuc === '') {
+    if (ky === '−') bieuThuc = ky;
+  } else if (ky === '.') {
+    const soHienTai = bieuThuc.match(/[\d.]*$/)[0];
+    if (!soHienTai.includes('.')) bieuThuc += soHienTai === '' ? '0.' : '.';
+  } else {
+    bieuThuc += ky;
+  }
+  capNhat();
+}
+
+function themNgoac() {
+  const soMo = (bieuThuc.match(/\(/g) || []).length;
+  const soDong = (bieuThuc.match(/\)/g) || []).length;
+  const cuoi = bieuThuc.slice(-1);
+  const cuoiLaSo = /[\d)%]/.test(cuoi);
+
+  daTinh = false;
+  bieuThuc += soMo > soDong && cuoiLaSo ? ')' : '(';
+  capNhat();
+}
+
+function xoaHet() {
+  bieuThuc = '';
+  daTinh = false;
+  capNhat();
+}
+
+function xoaMotKyTu() {
+  bieuThuc = bieuThuc.slice(0, -1);
+  capNhat();
+}
+
+function bang() {
+  if (bieuThuc === '') return;
+  try {
+    const kq = String(tinh(bieuThuc));
+    phepTinhEl.textContent = bieuThuc + ' =';
+    ketQuaEl.textContent = kq;
+    bieuThuc = kq;
+    daTinh = true;
+  } catch {
+    ketQuaEl.textContent = 'Lỗi';
+    bieuThuc = '';
+  }
+}
+
