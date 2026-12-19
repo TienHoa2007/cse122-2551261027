@@ -58,4 +58,13 @@
         return true;
     }
 
+    hoten.addEventListener("input", () => hienThiKetQua(hoten, kiemTraHoTen));
+    email.addEventListener("input", () => hienThiKetQua(email, kiemTraEmail));
+    matkhau.addEventListener("input", () => {
+        hienThiKetQua(matkhau, kiemTraMatKhau);
+        if (xacnhan.value !== "") hienThiKetQua(xacnhan, kiemTraXacNhan);
+    });
+    xacnhan.addEventListener("input", () => hienThiKetQua(xacnhan, kiemTraXacNhan));
+
+    });
 })();
