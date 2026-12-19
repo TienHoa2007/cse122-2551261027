@@ -90,3 +90,18 @@ header h1 {
         --text-color: #e6ebe6;
     }
 }
+@media (max-width: 800px) {
+  .luoi-ky-quan {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .luoi-ky-quan {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+  .dan-nhap {
+    padding: 14px 16px;
+  }
+}
