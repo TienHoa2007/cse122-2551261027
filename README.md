@@ -20,7 +20,7 @@ cd cse122-2551261027
 py -m http.server 8000
 ```
 
-Mở [http://localhost:8000/ex01/](http://localhost:8000/ex01/) trong trình duyệt. Đổi `ex01` thành thư mục bài tập muốn xem. Dừng server bằng `Ctrl+C`.
+Mở [http://localhost:8000/ex11/](http://localhost:8000/ex11/) trong trình duyệt. Đổi `ex11` thành thư mục bài tập muốn xem. Dừng server bằng `Ctrl+C`.
 
 ## Cấu trúc thư mục
 
