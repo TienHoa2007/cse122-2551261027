@@ -20,7 +20,7 @@ cd cse122-2551261027
 py -m http.server 8000
 ```
 
-Mở [http://localhost:8000/ex11/](http://localhost:8000/ex11/) trong trình duyệt. Đổi `ex11` thành thư mục bài tập muốn xem. Dừng server bằng `Ctrl+C`.
+Mở [http://localhost:8000/ex12/](http://localhost:8000/ex12/) trong trình duyệt. Đổi `ex12` thành thư mục bài tập muốn xem. Dừng server bằng `Ctrl+C`.
 
 ## Cấu trúc thư mục
 
@@ -30,7 +30,7 @@ Mỗi thư mục `exXX` tương ứng với một bài tập riêng biệt, thư
 - `images/` — Hình ảnh sử dụng trong bài (nếu có)
 
 ### Danh sách bài tập hiện có
-- `ex01` – `ex11`: Các bài tập thực hành HTML & CSS cơ bản
+- `ex01` – `ex12`: Các bài tập thực hành HTML, CSS và JavaScript cơ bản
 
 ### Minh họa kết quả
 
@@ -53,6 +53,10 @@ Mỗi thư mục `exXX` tương ứng với một bài tập riêng biệt, thư
 **Bài tập `ex11` — Thư viện ảnh Việt Nam**
 
 ![Kết quả ex11](docs/ex11.png)
+
+**Bài tập `ex12` — In lịch Vạn Niên**
+
+![Kết quả ex12](docs/ex12.png)
 
 ## Cách xem bài tập
 
