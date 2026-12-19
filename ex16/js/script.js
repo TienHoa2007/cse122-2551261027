@@ -1,0 +1,46 @@
+(() => {
+    const form = document.getElementById("form-them");
+    const oNhap = document.getElementById("o-nhap");
+    const danhSach = document.getElementById("danh-sach");
+    const chanTrang = document.getElementById("chan-trang");
+
+    if (!form || !oNhap || !danhSach || !chanTrang) return;
+
+    let congViec = [
+        { id: 1, ten: "Đọc chương HTML5 cơ bản", done: true },
+        { id: 2, ten: "Làm bài tập CSS Grid", done: false },
+        { id: 3, ten: "Quay video OBS nộp bài", done: false },
+    ];
+
+    function render() {
+        const frag = document.createDocumentFragment();
+
+        congViec.forEach(function (viec) {
+            const li = document.createElement("li");
+            li.dataset.id = viec.id;
+            if (viec.done) li.classList.add("done");
+
+            const oKiem = document.createElement("span");
+            oKiem.className = "o-kiem";
+            oKiem.setAttribute("aria-hidden", "true");
+
+            const tenViec = document.createElement("span");
+            tenViec.className = "ten-viec";
+            tenViec.textContent = viec.ten;
+
+            const nutXoa = document.createElement("button");
+            nutXoa.className = "nut-xoa";
+            nutXoa.type = "button";
+            nutXoa.textContent = "Xoá";
+            nutXoa.setAttribute("aria-label", "Xoá: " + viec.ten);
+
+            li.append(oKiem, tenViec, nutXoa);
+            frag.appendChild(li);
+        });
+
+        danhSach.innerHTML = "";
+        danhSach.appendChild(frag);
+    }
+
+    render();
+})();
