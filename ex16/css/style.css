@@ -167,3 +167,42 @@ li.done .ten-viec {
     overflow: hidden;
     clip: rect(0 0 0 0);
 }
+
+@media (max-width: 640px) {
+    main {
+        padding: 16px 12px;
+    }
+
+    .ung-dung {
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 1.25rem;
+    }
+
+    .khu-nhap,
+    .khu-danh-sach,
+    .chan-trang {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #0f0a1f;
+    --bg-card: #1c1633;
+    --text-primary: #f3f4f6;
+    --text-secondary: #a1a1aa;
+    --text-done: #6b7280;
+
+    --border-input: #4c3b80;
+    --border-row: #2e2550;
+
+    --bg-delete: #4a1d1d;
+    --text-delete: #fca5a5;
+
+    --shadow: rgba(0, 0, 0, 0.5);
+  }
+}
