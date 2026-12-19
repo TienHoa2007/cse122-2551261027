@@ -44,10 +44,9 @@ calendarForm.addEventListener("submit", function (event) {
     );
 });
 
-showGreeting();
-
 const today = new Date();
 dayInput.value = today.getDate();
 monthInput.value = today.getMonth() + 1;
 yearInput.value = today.getFullYear();
 printCalendar(today.getDate(), today.getMonth() + 1, today.getFullYear());
+showGreeting();
