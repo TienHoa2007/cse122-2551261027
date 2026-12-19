@@ -42,5 +42,18 @@
         danhSach.appendChild(frag);
     }
 
+    form.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        const ten = oNhap.value.trim();
+        if (ten === "") return;
+
+        congViec.push({ id: Date.now(), ten: ten, done: false });
+
+        oNhap.value = "";
+        oNhap.focus();
+        render();
+    });
+
     render();
 })();
