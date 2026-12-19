@@ -142,3 +142,36 @@ function bang() {
   }
 }
 
+banPhim.addEventListener('click', (e) => {
+  const nut = e.target.closest('button');
+  if (!nut) return;
+
+  const { phim, hanhDong } = nut.dataset;
+  if (phim) themKyTu(phim);
+  else if (hanhDong === 'xoa') xoaHet();
+  else if (hanhDong === 'ngoac') themNgoac();
+  else if (hanhDong === 'bang') bang();
+});
+
+document.addEventListener('keydown', (e) => {
+  const k = e.key;
+  const doiToanTu = { '*': '×', '/': '÷', '-': '−' };
+
+  if (/^[0-9.]$/.test(k) || k === '+' || k === '%') {
+    themKyTu(k);
+  } else if (doiToanTu[k]) {
+    e.preventDefault();
+    themKyTu(doiToanTu[k]);
+  } else if (k === '(' || k === ')') {
+    themKyTu(k);
+  } else if (k === 'Enter' || k === '=') {
+    e.preventDefault();
+    bang();
+  } else if (k === 'Backspace') {
+    xoaMotKyTu();
+  } else if (k === 'Escape' || k.toLowerCase() === 'c') {
+    xoaHet();
+  }
+});
+
+capNhat();
