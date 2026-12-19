@@ -36,3 +36,20 @@ const kyQuan = [
     alt: 'Thạch nhũ bên trong động Phong Nha',
   },
 ];
+
+const luoi = document.getElementById('luoi-ky-quan');
+
+kyQuan.forEach((kq, index) => {
+  const the = document.createElement('article');
+  the.className = 'the';
+
+  the.innerHTML = `
+        <img src="${kq.anh}" alt="${kq.alt}" width="400" height="150">
+        <div class="noi-dung">
+            <h2>${index + 1}. ${kq.ten}</h2>
+            <p>${kq.moTa}</p>
+        </div>
+    `;
+
+  luoi.appendChild(the);
+});
