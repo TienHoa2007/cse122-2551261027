@@ -78,6 +78,11 @@
 
         if (ketQua.every((x) => x === true)) {
             alert("Đăng ký thành công!");
+        } else {
+            const oLoi = [hoten, email, matkhau, xacnhan].find((o) =>
+                o.classList.contains("loi")
+            );
+            if (oLoi) oLoi.focus();
         }
     });
 })();
