@@ -11,3 +11,9 @@
   --shadow-card: 0 4px 14px rgba(30, 36, 56, 0.08);
   --shadow-hot: 0 16px 36px rgba(79, 70, 229, 0.22);
 }
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
