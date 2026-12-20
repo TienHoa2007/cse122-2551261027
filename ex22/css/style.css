@@ -27,3 +27,15 @@ body {
     min-height: 100vh;
     padding: 24px;
 }
+
+.thanh-dau {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 900px;
+    margin: 0 auto 24px;
+}
+
+.thanh-dau h1 {
+    font-size: 28px;
+}
