@@ -34,6 +34,30 @@ Mỗi thư mục `exXX` tương ứng với một bài tập riêng biệt, thư
 
 ### Minh họa kết quả
 
+**Bài tập `ex01` — Bốn Mùa**
+
+![Kết quả ex01](docs/ex01.png)
+
+**Bài tập `ex02` — Hành trình Trung Hoa**
+
+![Kết quả ex02](docs/ex02.png)
+
+**Bài tập `ex03` — Vịnh Hạ Long**
+
+![Kết quả ex03](docs/ex03.png)
+
+**Bài tập `ex04` — Đà Nẵng**
+
+![Kết quả ex04](docs/ex04.png)
+
+**Bài tập `ex05` — Công ty Hoa tươi Nhân Ái**
+
+![Kết quả ex05](docs/ex05.png)
+
+**Bài tập `ex06` — Các món ngon Hà Nội**
+
+![Kết quả ex06](docs/ex06.png)
+
 **Bài tập `ex07` — Double Rich**
 
 ![Kết quả ex07](docs/ex07.png)
