@@ -1,0 +1,42 @@
+:root {
+  --color-bg: #ffffff;
+  --color-text: #222222;
+  --color-primary: #e65100;
+  --color-green: #2e7d32;
+  --color-green-bg: #f4fbf4;
+  --radius: 8px;
+  --gap: 24px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Times New Roman', Times, serif;
+  line-height: 1.7;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+.trang {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h1 {
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--color-primary);
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+h1 span {
+  display: block;
+  font-size: 0.6em;
+  font-weight: 400;
+}
