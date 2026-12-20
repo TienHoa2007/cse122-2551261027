@@ -1,0 +1,13 @@
+:root {
+  --color-bg: #f1f3fb;
+  --color-surface: #ffffff;
+  --color-text: #1e2438;
+  --color-text-muted: #64708a;
+  --color-border: #e3e7f1;
+  --color-primary: #4f46e5;
+  --color-primary-text: #ffffff;
+  --color-badge-bg: #e8e8fb;
+  --color-btn-bg: #eff2f7;
+  --shadow-card: 0 4px 14px rgba(30, 36, 56, 0.08);
+  --shadow-hot: 0 16px 36px rgba(79, 70, 229, 0.22);
+}
