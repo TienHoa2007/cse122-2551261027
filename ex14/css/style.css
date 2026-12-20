@@ -80,16 +80,6 @@ header h1 {
   line-height: 1.4;
 }
 
-
-@media (prefers-color-scheme: dark) {
-    :root {
-        --lead-text: #a5d6a7;
-        --border-color: #3a443a;
-        --page-bg: #121612;
-        --card-bg: #1e251e;
-        --text-color: #e6ebe6;
-    }
-}
 @media (max-width: 800px) {
   .luoi-ky-quan {
     grid-template-columns: repeat(2, 1fr);

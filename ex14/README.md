@@ -30,7 +30,7 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 ## Tệp chính
 
 - `index.html`: cấu trúc trang và vùng lưới hiển thị danh sách kỳ quan.
-- `css/style.css`: giao diện lưới thẻ responsive và hỗ trợ chế độ tối (`prefers-color-scheme: dark`).
+- `css/style.css`: giao diện lưới thẻ responsive theo bảng màu đề bài.
 - `js/script.js`: dữ liệu và mã tạo các thẻ kỳ quan trong DOM.
 - `images/`: hình ảnh của 6 kỳ quan thiên nhiên.
 
