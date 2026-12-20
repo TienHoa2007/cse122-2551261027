@@ -66,5 +66,18 @@
     });
     xacnhan.addEventListener("input", () => hienThiKetQua(xacnhan, kiemTraXacNhan));
 
+    form.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const ketQua = [
+            hienThiKetQua(hoten, kiemTraHoTen),
+            hienThiKetQua(email, kiemTraEmail),
+            hienThiKetQua(matkhau, kiemTraMatKhau),
+            hienThiKetQua(xacnhan, kiemTraXacNhan),
+        ];
+
+        if (ketQua.every((x) => x === true)) {
+            alert("Đăng ký thành công!");
+        }
     });
 })();
