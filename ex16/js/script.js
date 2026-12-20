@@ -40,6 +40,11 @@
 
         danhSach.innerHTML = "";
         danhSach.appendChild(frag);
+
+        const conLai = congViec.filter(function (v) {
+            return !v.done;
+        }).length;
+        chanTrang.textContent = "Còn " + conLai + " việc chưa hoàn thành";
     }
 
     form.addEventListener("submit", function (e) {
