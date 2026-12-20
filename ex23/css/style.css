@@ -14,3 +14,9 @@
   --transition: 0.4s ease;
 }
 
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
