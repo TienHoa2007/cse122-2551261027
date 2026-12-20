@@ -7,5 +7,10 @@
   --color-overlay-start: rgba(0, 0, 0, 0);
   --color-overlay-end: rgba(0, 0, 0, 0.75);
   --color-shadow: rgba(15, 23, 42, 0.15);
+
+  --radius: 12px;
+  --gap: 16px;
+  --img-height: 180px;
+  --transition: 0.4s ease;
 }
 
