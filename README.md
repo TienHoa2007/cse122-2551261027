@@ -34,7 +34,7 @@ Mỗi thư mục `exXX` tương ứng với một bài tập riêng biệt, thư
 
 ## Danh sách bài tập
 
-Có 14 bài tập từ `ex01` đến `ex14`, dùng HTML, CSS và JavaScript cơ bản.
+Có 15 bài tập từ `ex01` đến `ex15`, dùng HTML, CSS và JavaScript cơ bản.
 
 | Bài tập | Chủ đề                      |         Xem          |
 | :-----: | --------------------------- | :------------------: |
@@ -52,6 +52,7 @@ Có 14 bài tập từ `ex01` đến `ex14`, dùng HTML, CSS và JavaScript cơ 
 | `ex12`  | In lịch Vạn Niên            | [Ảnh](docs/ex12.png) |
 | `ex13`  | Đồng hồ điện tử             | [Ảnh](docs/ex13.png) |
 | `ex14`  | 6 kỳ quan thiên nhiên       | [Ảnh](docs/ex14.png) |
+| `ex15`  | Máy tính bỏ túi             | [Ảnh](docs/ex15.png) |
 
 ## Minh họa kết quả
 
@@ -152,6 +153,13 @@ Nhấn vào từng mục để xem ảnh chụp màn hình.
 <summary><b>Bài tập ex14 — 6 kỳ quan thiên nhiên Việt Nam</b></summary>
 
 ![Kết quả ex14](docs/ex14.png)
+
+</details>
+
+<details>
+<summary><b>Bài tập ex15 — Máy tính bỏ túi</b></summary>
+
+![Kết quả ex15](docs/ex15.png)
 
 </details>
 
