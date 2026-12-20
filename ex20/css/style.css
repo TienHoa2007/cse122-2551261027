@@ -69,3 +69,32 @@ main {
   white-space: nowrap;
 }
 
+.khung-anh {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 1rem 1.25rem 1.25rem;
+  background: var(--color-frame);
+  border-radius: 12px;
+}
+.khung-anh figure {
+  margin: 0;
+}
+
+.chu-nghe-thuat {
+  margin-top: 0.5rem;
+  text-align: center;
+  font-size: 1.9rem;
+  font-style: italic;
+  font-weight: 600;
+  background: linear-gradient(
+    90deg,
+    var(--color-gold-dark),
+    var(--color-gold-light),
+    var(--color-gold)
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
