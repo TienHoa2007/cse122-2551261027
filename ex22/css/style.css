@@ -82,3 +82,14 @@ body.toi .cong-gat .cham {
     border-radius: 12px;
     padding: 20px;
 }
+
+.the h2 {
+    font-size: 18px;
+    color: var(--accent);
+    margin-bottom: 8px;
+}
+
+.the p {
+    line-height: 1.6;
+    font-size: 15px;
+}
