@@ -48,3 +48,10 @@ body {
   color: var(--color-text-muted);
   margin-top: 6px;
 }
+
+.plans {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  align-items: stretch;
+}
