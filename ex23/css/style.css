@@ -49,3 +49,8 @@ body {
   margin: 0 auto;
 }
 
+.o-anh {
+  position: relative;
+  overflow: hidden;
+}
+
