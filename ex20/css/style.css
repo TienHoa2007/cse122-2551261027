@@ -132,3 +132,9 @@ main {
 .anh[data-effect='invert'] {
   --fx-invert: 1;
 }
+.anh[data-effect='fliph'] {
+  transform: scaleX(-1);
+}
+.anh[data-effect='flipv'] {
+  transform: scaleY(-1);
+}
