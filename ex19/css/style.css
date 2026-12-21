@@ -27,3 +27,12 @@ body {
   border-radius: 8px;
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
 }
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 28px;
+  color: #c9a227;
+  text-shadow:
+    2px 2px 0 #8a6d0b,
+    4px 4px 6px rgba(0, 0, 0, 0.3);
+}
