@@ -8,24 +8,23 @@ const giayDonVi = document.getElementById('giay-donvi');
 const dsHaiCham = document.querySelectorAll('.hai-cham');
 const loiChao = document.getElementById('loi-chao');
 
-function hienSo(the, so) {
-  the.src = 'images/0' + so + '.gif';
-  the.alt = 'Số ' + so;
-}
+const hienSo = (the, so) => {
+  the.src = `images/0${so}.gif`;
+};
 
-function hienCapSo(theChuc, theDonVi, n) {
-  hienSo(theChuc, Math.floor(n / 10));
-  hienSo(theDonVi, n % 10);
-}
+const hienCapSo = (theChuc, theDonVi, n) => {
+  const chuoi = String(n).padStart(2, '0');
+  hienSo(theChuc, chuoi[0]);
+  hienSo(theDonVi, chuoi[1]);
+};
 
-function layLoiChao(gio) {
-  if (gio >= 5 && gio < 11) return 'Chào buổi sáng';
-  if (gio >= 11 && gio < 13) return 'Chào buổi trưa';
-  if (gio >= 13 && gio < 18) return 'Chào buổi chiều';
-  return 'Chào buổi tối';
-}
+const layLoiChao = (gio) => {
+  if (gio >= 5 && gio < 11) return 'Chào buổi sáng!';
+  if (gio >= 11 && gio < 18) return 'Chào buổi chiều!';
+  return 'Chào buổi tối!';
+};
 
-function capNhat() {
+const capNhat = () => {
   const bayGio = new Date();
   const gio = bayGio.getHours();
   const phut = bayGio.getMinutes();
@@ -35,12 +34,17 @@ function capNhat() {
   hienCapSo(phutChuc, phutDonVi, phut);
   hienCapSo(giayChuc, giayDonVi, giay);
 
-  dsHaiCham.forEach(function (dau) {
+  dsHaiCham.forEach((dau) => {
     dau.classList.toggle('an', giay % 2 === 1);
   });
 
   loiChao.textContent = layLoiChao(gio);
-}
+};
 
-capNhat();
-setInterval(capNhat, 1000);
+const lenLich = () => {
+  capNhat();
+  setTimeout(lenLich, 1000 - (Date.now() % 1000));
+};
+
+document.addEventListener('visibilitychange', capNhat);
+lenLich();

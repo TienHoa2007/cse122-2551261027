@@ -2,7 +2,7 @@
   --bg-page: #f0f1f5;
   --bg-card: #ffffff;
   --bg-clock: #000000;
-  --color-greeting: #c8262f;
+  --color-greeting: #c62828;
   --color-text: #1a1a1a;
 
   --digit-size: 40px;
@@ -77,7 +77,8 @@ body {
   width: 1px;
   height: 1px;
   overflow: hidden;
-  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 @media (max-width: 600px) {
@@ -103,8 +104,15 @@ body {
 @media (prefers-color-scheme: dark) {
   :root {
     --bg-page: #14151a;
-    --bg-card: #23252d;
-    --color-greeting: #ff6b73;
     --color-text: #e6e6e6;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dong-ho .hai-cham {
+    transition: none;
+  }
+  .hai-cham.an {
+    opacity: 1;
   }
 }
