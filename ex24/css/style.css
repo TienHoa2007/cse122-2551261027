@@ -67,3 +67,13 @@ body {
   padding: 24px;
   box-shadow: var(--shadow-card);
 }
+
+.badge {
+  background: var(--color-badge-bg);
+  color: var(--color-primary);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
