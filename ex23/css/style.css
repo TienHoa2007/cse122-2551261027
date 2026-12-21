@@ -52,5 +52,8 @@ body {
 .o-anh {
   position: relative;
   overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  box-shadow: 0 4px 14px var(--color-shadow);
 }
 
