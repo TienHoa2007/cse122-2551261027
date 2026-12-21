@@ -34,3 +34,17 @@ body {
   margin: 0 auto;
   padding: 40px 20px;
 }
+
+.pricing-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.pricing-header h1 {
+  font-size: 1.9rem;
+}
+
+.pricing-header p {
+  color: var(--color-text-muted);
+  margin-top: 6px;
+}
