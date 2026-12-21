@@ -18,3 +18,12 @@ body {
   max-width: 1000px;
   margin: 0 auto;
 }
+
+.bai-viet img {
+  display: block;
+  grid-row: 1 / span 2;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
