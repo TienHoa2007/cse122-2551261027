@@ -67,3 +67,11 @@ body.toi .cong-gat {
 body.toi .cong-gat .cham {
     transform: translateX(32px);
 }
+
+.noi-dung {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
