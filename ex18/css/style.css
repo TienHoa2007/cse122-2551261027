@@ -61,3 +61,34 @@ h1 span {
   padding-right: 8px;
   color: var(--color-primary);
 }
+
+.anh img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+}
+
+.huong-vi {
+  border: 2px solid var(--color-green);
+  background: var(--color-green-bg);
+  border-radius: var(--radius);
+  padding: 16px 24px;
+}
+
+.huong-vi h2 {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: var(--color-green);
+  margin-bottom: 8px;
+}
+
+.huong-vi ul {
+  columns: 2;
+  column-gap: var(--gap);
+  padding-left: 20px;
+}
+
+.huong-vi li {
+  break-inside: avoid;
+}
