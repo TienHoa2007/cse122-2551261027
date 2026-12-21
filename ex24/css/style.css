@@ -28,3 +28,9 @@ body {
   color: var(--color-text);
   min-height: 100vh;
 }
+
+.pricing {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
