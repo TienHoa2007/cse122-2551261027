@@ -75,3 +75,10 @@ body.toi .cong-gat .cham {
     flex-direction: column;
     gap: 16px;
 }
+
+.the {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+}
