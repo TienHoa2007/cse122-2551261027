@@ -138,3 +138,13 @@ main {
 .anh[data-effect='flipv'] {
   transform: scaleY(-1);
 }
+.anh[data-effect='glow'] {
+  --fx-shadow-1: 0 0 14px var(--color-glow);
+}
+.anh[data-effect='shadow'] {
+  --fx-shadow-1: 4px 4px 4px var(--color-shadow);
+}
+.anh[data-effect='bold-shadow'] {
+  --fx-shadow-1: 3px 3px 0 var(--color-shadow);
+  --fx-shadow-2: 6px 6px 0 var(--color-shadow);
+}
