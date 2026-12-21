@@ -98,3 +98,37 @@ main {
   -webkit-text-fill-color: transparent;
 }
 
+.anh {
+  display: block;
+  max-width: 100%;
+  height: auto;
+
+  --fx-gray: 0;
+  --fx-invert: 0;
+  --fx-blur: 0px;
+  --fx-alpha: 1;
+  --fx-contrast: 1;
+  --fx-brightness: 1;
+  --fx-shadow-1: 0 0 0 transparent;
+  --fx-shadow-2: 0 0 0 transparent;
+
+  filter: grayscale(var(--fx-gray)) invert(var(--fx-invert))
+    blur(var(--fx-blur)) opacity(var(--fx-alpha))
+    contrast(var(--fx-contrast)) brightness(var(--fx-brightness))
+    drop-shadow(var(--fx-shadow-1)) drop-shadow(var(--fx-shadow-2));
+  transform: none;
+  transition:
+    filter 0.5s ease,
+    transform 0.5s ease;
+}
+
+.anh[data-effect='gray'] {
+  --fx-gray: 1;
+}
+.anh[data-effect='xray'] {
+  --fx-gray: 1;
+  --fx-invert: 1;
+}
+.anh[data-effect='invert'] {
+  --fx-invert: 1;
+}
