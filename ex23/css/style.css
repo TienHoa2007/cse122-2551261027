@@ -37,3 +37,7 @@ body {
   margin-bottom: 6px;
 }
 
+.page-header p {
+  color: var(--color-text-muted);
+}
+
