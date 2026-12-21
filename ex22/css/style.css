@@ -59,3 +59,11 @@ body {
     border-radius: 50%;
     background: #ffffff;
 }
+
+body.toi .cong-gat {
+    background: var(--accent);
+}
+
+body.toi .cong-gat .cham {
+    transform: translateX(32px);
+}
