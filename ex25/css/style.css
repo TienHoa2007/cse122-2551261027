@@ -1,0 +1,23 @@
+:root {
+  --primary-color: #0d86ff;
+  --page-background: #f6f7f9;
+  --surface-background: #ffffff;
+  --text-color: #1f2328;
+  --footer-background: #000000;
+  --footer-text: #ffffff;
+}
+
+body {
+  background-color: var(--page-background);
+  color: var(--text-color);
+}
+
+.navbar {
+  background-color: var(--primary-color);
+}
+
+.hero,
+.card {
+  background-color: var(--surface-background);
+  color: var(--text-color);
+}
