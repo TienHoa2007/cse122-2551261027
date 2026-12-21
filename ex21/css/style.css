@@ -50,3 +50,25 @@ img {
   display: block;
 }
 
+.banner {
+  grid-area: banner;
+  display: flex;
+  align-items: center;
+  gap: var(--gap);
+  padding: 10px 20px;
+  color: var(--color-on-primary);
+  background: var(--color-primary) url('../images/Nen_banner.jpg') center / cover
+    no-repeat;
+  background-blend-mode: multiply;
+}
+
+.banner__logo {
+  width: 40px;
+  height: 40px;
+}
+
+.banner__title {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
