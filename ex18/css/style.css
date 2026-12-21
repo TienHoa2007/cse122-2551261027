@@ -92,3 +92,13 @@ h1 span {
 .huong-vi li {
   break-inside: avoid;
 }
+
+@media (max-width: 700px) {
+  .cot-bai {
+    grid-template-columns: 1fr;
+  }
+
+  .huong-vi ul {
+    columns: 1;
+  }
+}
