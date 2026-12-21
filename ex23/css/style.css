@@ -41,3 +41,9 @@ body {
   color: var(--color-text-muted);
 }
 
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--gap);
+}
+
