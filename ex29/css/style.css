@@ -14,3 +14,8 @@
   --stripe: #f2f2f3;
   --hover: #e6f0fd;
 }
+
+body {
+  background-color: var(--page-bg);
+  color: var(--text);
+}
