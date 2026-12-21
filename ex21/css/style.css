@@ -34,3 +34,19 @@ body {
   background-color: var(--color-bg);
 }
 
+.khung-4-vung {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: var(--sidebar-width) 1fr var(--ads-width);
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    'banner banner banner'
+    'menu   main   qc';
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
