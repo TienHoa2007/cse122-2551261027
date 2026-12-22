@@ -145,3 +145,12 @@ body {
 .plan.hot:hover {
   transform: translateY(-16px);
 }
+
+@media (max-width: 768px) {
+  .plans {
+    grid-template-columns: 1fr;
+  }
+  .plan.hot {
+    transform: none;
+  }
+}
