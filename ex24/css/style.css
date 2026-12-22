@@ -82,3 +82,17 @@ body {
   font-size: 1.1rem;
   margin-top: 12px;
 }
+
+.price {
+  margin: 6px 0 18px;
+}
+
+.price strong {
+  font-size: 2.2rem;
+}
+
+.price span {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin-left: 4px;
+}
