@@ -43,3 +43,14 @@ footer {
     height: 220px;
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary-color: #0a58ca;
+    --page-background: #0f1115;
+    --surface-background: #1b1f27;
+    --text-color: #e6e8eb;
+    --footer-background: #050608;
+    --footer-text: #c9ced6;
+  }
+}
