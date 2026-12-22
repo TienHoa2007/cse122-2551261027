@@ -24,3 +24,8 @@ h1.fg-primary {
 #trinh {
   --bs-carousel-indicator-bg: var(--indicator);
 }
+
+.slide-img {
+  height: 360px;
+  object-fit: cover;
+}
