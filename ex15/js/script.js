@@ -1,177 +1,219 @@
-const phepTinhEl = document.querySelector('.phep-tinh');
-const ketQuaEl = document.querySelector('.ket-qua');
-const banPhim = document.querySelector('.ban-phim');
+(() => {
+  const phepTinhEl = document.querySelector('.phep-tinh');
+  const ketQuaEl = document.querySelector('.ket-qua');
+  const banPhim = document.querySelector('.ban-phim');
 
-let bieuThuc = '';
-let daTinh = false;
+  if (!phepTinhEl || !ketQuaEl || !banPhim) return;
 
-const TOAN_TU = ['+', '−', '×', '÷'];
+  let bieuThuc = '';
+  let daTinh = false;
 
-function tinh(chuoi) {
-  const soMo = (chuoi.match(/\(/g) || []).length;
-  const soDong = (chuoi.match(/\)/g) || []).length;
-  chuoi += ')'.repeat(Math.max(0, soMo - soDong));
+  const TOAN_TU = ['+', '−', '×', '÷'];
 
-  const tokens = chuoi.match(/\d+\.?\d*|\.\d+|[+−×÷%()]/g);
-  if (!tokens || tokens.join('') !== chuoi) throw new Error('Biểu thức sai');
+  function tinh(chuoi) {
+    const soMo = (chuoi.match(/\(/g) || []).length;
+    const soDong = (chuoi.match(/\)/g) || []).length;
+    chuoi += ')'.repeat(Math.max(0, soMo - soDong));
 
-  let i = 0;
+    const tokens = chuoi.match(/\d+\.?\d*|\.\d+|[+−×÷%()]/g);
+    if (!tokens || tokens.join('') !== chuoi) throw new Error('Biểu thức sai');
 
-  function congTru() {
-    let v = nhanChia();
-    while (tokens[i] === '+' || tokens[i] === '−') {
-      const op = tokens[i++];
-      const r = nhanChia();
-      v = op === '+' ? v + r : v - r;
-    }
-    return v;
-  }
-  function nhanChia() {
-    let v = dau();
-    while (tokens[i] === '×' || tokens[i] === '÷') {
-      const op = tokens[i++];
-      const r = dau();
-      if (op === '÷' && r === 0) throw new Error('Chia cho 0');
-      v = op === '×' ? v * r : v / r;
-    }
-    return v;
-  }
+    let i = 0;
 
-  function dau() {
-    if (tokens[i] === '−') {
-      i++;
-      return -dau();
-    }
-    if (tokens[i] === '+') {
-      i++;
-      return dau();
-    }
-    let v = nguyenTo();
-    while (tokens[i] === '%') {
-      i++;
-      v /= 100;
-    }
-    return v;
-  }
-
-  function nguyenTo() {
-    const t = tokens[i++];
-    if (t === '(') {
-      const v = congTru();
-      if (tokens[i++] !== ')') throw new Error('Thiếu ngoặc');
+    function congTru() {
+      let v = nhanChia();
+      while (tokens[i] === '+' || tokens[i] === '−') {
+        const op = tokens[i++];
+        const r = nhanChia();
+        v = op === '+' ? v + r : v - r;
+      }
       return v;
     }
-    const n = parseFloat(t);
-    if (isNaN(n)) throw new Error('Không phải số');
-    return n;
+    function nhanChia() {
+      let v = dau();
+      while (tokens[i] === '×' || tokens[i] === '÷') {
+        const op = tokens[i++];
+        const r = dau();
+        if (op === '÷' && r === 0) throw new Error('Chia cho 0');
+        v = op === '×' ? v * r : v / r;
+      }
+      return v;
+    }
+
+    function dau() {
+      if (tokens[i] === '−') {
+        i++;
+        return -dau();
+      }
+      if (tokens[i] === '+') {
+        i++;
+        return dau();
+      }
+      let v = nguyenTo();
+      while (tokens[i] === '%') {
+        i++;
+        v /= 100;
+      }
+      return v;
+    }
+
+    function nguyenTo() {
+      const t = tokens[i++];
+      if (t === '(') {
+        const v = congTru();
+        if (tokens[i++] !== ')') throw new Error('Thiếu ngoặc');
+        return v;
+      }
+      const n = parseFloat(t);
+      if (isNaN(n)) throw new Error('Không phải số');
+      return n;
+    }
+
+    const kq = congTru();
+    if (i !== tokens.length) throw new Error('Biểu thức sai');
+    if (!isFinite(kq)) throw new Error('Kết quả vô cực');
+
+    return Number(kq.toFixed(10));
   }
 
-  const kq = congTru();
-  if (i !== tokens.length) throw new Error('Biểu thức sai');
-  if (!isFinite(kq)) throw new Error('Kết quả vô cực');
-
-  return Number(kq.toFixed(10));
-}
-
-function capNhat() {
-  phepTinhEl.textContent = bieuThuc;
-  if (bieuThuc === '') {
-    ketQuaEl.textContent = '0';
-    return;
-  }
-  try {
-    ketQuaEl.textContent = tinh(bieuThuc);
-  } catch {}
-}
-
-function themKyTu(ky) {
-  const cuoi = bieuThuc.slice(-1);
-  const laToanTu = TOAN_TU.includes(ky);
-
-  if (daTinh) {
-    if (!laToanTu && ky !== '%') bieuThuc = '';
-    daTinh = false;
+  function capNhat() {
+    phepTinhEl.textContent = bieuThuc;
+    if (bieuThuc === '') {
+      ketQuaEl.textContent = '0';
+      return;
+    }
+    try {
+      ketQuaEl.textContent = tinh(bieuThuc);
+    } catch {
+      ketQuaEl.textContent = '';
+    }
   }
 
-  if (laToanTu && TOAN_TU.includes(cuoi)) {
-    bieuThuc = bieuThuc.slice(0, -1) + ky;
-  } else if (laToanTu && bieuThuc === '') {
-    if (ky === '−') bieuThuc = ky;
-  } else if (ky === '.') {
-    const soHienTai = bieuThuc.match(/[\d.]*$/)[0];
-    if (!soHienTai.includes('.')) bieuThuc += soHienTai === '' ? '0.' : '.';
-  } else {
-    bieuThuc += ky;
+  function themKyTu(ky) {
+    const cuoi = bieuThuc.slice(-1);
+    const laToanTu = TOAN_TU.includes(ky);
+
+    if (daTinh) {
+      if (!laToanTu && ky !== '%') bieuThuc = '';
+      daTinh = false;
+    }
+
+    const sauKetQua = /[)%]/.test(bieuThuc.slice(-1));
+
+    if (laToanTu && TOAN_TU.includes(cuoi)) {
+      bieuThuc = bieuThuc.slice(0, -1) + ky;
+    } else if (laToanTu && bieuThuc === '') {
+      if (ky === '−') bieuThuc = ky;
+    } else if (sauKetQua && !laToanTu) {
+      // Không cho thêm số, dấu chấm hoặc "(" ngay sau ")" hoặc "%".
+      return;
+    } else if (ky === '%' && (cuoi === '' || TOAN_TU.includes(cuoi) || cuoi === '(')) {
+      return;
+    } else if (ky === '.') {
+      const soHienTai = bieuThuc.match(/[\d.]*$/)[0];
+      if (!soHienTai.includes('.')) bieuThuc += soHienTai === '' ? '0.' : '.';
+    } else {
+      bieuThuc += ky;
+    }
+    capNhat();
   }
-  capNhat();
-}
 
-function themNgoac() {
-  const soMo = (bieuThuc.match(/\(/g) || []).length;
-  const soDong = (bieuThuc.match(/\)/g) || []).length;
-  const cuoi = bieuThuc.slice(-1);
-  const cuoiLaSo = /[\d)%]/.test(cuoi);
+  function themNgoac(ky) {
+    const soMo = (bieuThuc.match(/\(/g) || []).length;
+    const soDong = (bieuThuc.match(/\)/g) || []).length;
+    const cuoi = bieuThuc.slice(-1);
+    const cuoiLaSo = /[\d)%]/.test(cuoi);
+    const sauToanTu = cuoi === '' || TOAN_TU.includes(cuoi) || cuoi === '(';
 
-  daTinh = false;
-  bieuThuc += soMo > soDong && cuoiLaSo ? ')' : '(';
-  capNhat();
-}
+    if (daTinh) {
+      if (ky === '(') {
+        bieuThuc = '';
+        daTinh = false;
+      } else {
+        return;
+      }
+    }
 
-function xoaHet() {
-  bieuThuc = '';
-  daTinh = false;
-  capNhat();
-}
+    const mo = soMo > soDong;
 
-function xoaMotKyTu() {
-  bieuThuc = bieuThuc.slice(0, -1);
-  capNhat();
-}
+    if (ky === '(') {
+      if (!sauToanTu) return;
+      bieuThuc += '(';
+    } else if (ky === ')') {
+      if (!mo || !cuoiLaSo) return;
+      bieuThuc += ')';
+    } else if (mo && cuoiLaSo) {
+      bieuThuc += ')';
+    } else if (sauToanTu) {
+      bieuThuc += '(';
+    } else {
+      return;
+    }
+    capNhat();
+  }
 
-function bang() {
-  if (bieuThuc === '') return;
-  try {
-    const kq = String(tinh(bieuThuc));
-    phepTinhEl.textContent = bieuThuc + ' =';
-    ketQuaEl.textContent = kq;
-    bieuThuc = kq;
-    daTinh = true;
-  } catch {
-    ketQuaEl.textContent = 'Lỗi';
+  function xoaHet() {
     bieuThuc = '';
+    daTinh = false;
+    capNhat();
   }
-}
 
-banPhim.addEventListener('click', (e) => {
-  const nut = e.target.closest('button');
-  if (!nut) return;
-
-  const { phim, hanhDong } = nut.dataset;
-  if (phim) themKyTu(phim);
-  else if (hanhDong === 'xoa') xoaHet();
-  else if (hanhDong === 'ngoac') themNgoac();
-  else if (hanhDong === 'bang') bang();
-});
-
-document.addEventListener('keydown', (e) => {
-  const k = e.key;
-  const doiToanTu = { '*': '×', '/': '÷', '-': '−' };
-
-  if (/^[0-9.]$/.test(k) || k === '+' || k === '%') {
-    themKyTu(k);
-  } else if (doiToanTu[k]) {
-    e.preventDefault();
-    themKyTu(doiToanTu[k]);
-  } else if (k === '(' || k === ')') {
-    themKyTu(k);
-  } else if (k === 'Enter' || k === '=') {
-    e.preventDefault();
-    bang();
-  } else if (k === 'Backspace') {
-    xoaMotKyTu();
-  } else if (k === 'Escape' || k.toLowerCase() === 'c') {
-    xoaHet();
+  function xoaMotKyTu() {
+    bieuThuc = bieuThuc.slice(0, -1);
+    daTinh = false;
+    capNhat();
   }
-});
 
-capNhat();
+  function bang() {
+    if (bieuThuc === '') return;
+    try {
+      const kq = String(tinh(bieuThuc));
+      phepTinhEl.textContent = bieuThuc + ' =';
+      ketQuaEl.textContent = kq;
+      bieuThuc = kq;
+      daTinh = true;
+    } catch {
+      phepTinhEl.textContent = bieuThuc + ' =';
+      ketQuaEl.textContent = 'Lỗi';
+      bieuThuc = '';
+      daTinh = false;
+    }
+  }
+
+  banPhim.addEventListener('click', (e) => {
+    const nut = e.target.closest('button');
+    if (!nut) return;
+
+    const { phim, hanhDong } = nut.dataset;
+    if (phim) themKyTu(phim);
+    else if (hanhDong === 'xoa') xoaHet();
+    else if (hanhDong === 'ngoac') themNgoac();
+    else if (hanhDong === 'bang') bang();
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+
+    const k = e.key;
+    const doiToanTu = { '*': '×', '/': '÷', '-': '−' };
+
+    if (/^[0-9.]$/.test(k) || k === '+' || k === '%') {
+      themKyTu(k);
+    } else if (doiToanTu[k]) {
+      e.preventDefault();
+      themKyTu(doiToanTu[k]);
+    } else if (k === '(' || k === ')') {
+      themNgoac(k);
+    } else if (k === 'Enter' || k === '=') {
+      e.preventDefault();
+      bang();
+    } else if (k === 'Backspace') {
+      e.preventDefault();
+      xoaMotKyTu();
+    } else if (k === 'Escape' || k.toLowerCase() === 'c') {
+      xoaHet();
+    }
+  });
+
+  capNhat();
+})();
