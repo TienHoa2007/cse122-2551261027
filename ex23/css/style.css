@@ -70,3 +70,13 @@ body {
   transform: scale(1.12);
 }
 
+.lop-phu {
+  position: absolute;
+  color: var(--color-caption);
+  background: linear-gradient(
+    to bottom,
+    var(--color-overlay-start),
+    var(--color-overlay-end)
+  );
+}
+
