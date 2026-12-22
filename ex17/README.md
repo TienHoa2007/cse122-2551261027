@@ -25,7 +25,7 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
   # mở http://localhost:8000/ex17/
   ```
 
-- **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem và kiểm tra biểu mẫu đăng ký.
+- **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem và kiểm tra biểu mẫu đăng ký. Nhấn `Enter` trong ô nhập để gửi biểu mẫu.
 
 ## Tệp chính
 

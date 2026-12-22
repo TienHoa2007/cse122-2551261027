@@ -16,13 +16,25 @@
 
         <section class="truong">
           <label for="hoten">Họ và tên</label>
-          <input type="text" id="hoten" name="hoten" aria-describedby="tb-hoten" />
+          <input
+            type="text"
+            id="hoten"
+            name="hoten"
+            autocomplete="name"
+            aria-describedby="tb-hoten"
+          />
           <div class="tb" id="tb-hoten" aria-live="polite"></div>
         </section>
 
         <section class="truong">
           <label for="email">Email</label>
-          <input type="text" id="email" name="email" aria-describedby="tb-email" />
+          <input
+            type="text"
+            id="email"
+            name="email"
+            autocomplete="email"
+            aria-describedby="tb-email"
+          />
           <div class="tb" id="tb-email" aria-live="polite"></div>
         </section>
 
@@ -32,6 +44,7 @@
             type="password"
             id="matkhau"
             name="matkhau"
+            autocomplete="new-password"
             aria-describedby="tb-matkhau"
           />
           <div class="tb" id="tb-matkhau" aria-live="polite"></div>
@@ -43,6 +56,7 @@
             type="password"
             id="xacnhan"
             name="xacnhan"
+            autocomplete="new-password"
             aria-describedby="tb-xacnhan"
           />
           <div class="tb" id="tb-xacnhan" aria-live="polite"></div>
@@ -51,6 +65,6 @@
         <button type="submit">Đăng ký</button>
       </form>
     </main>
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
   </body>
 </html>
