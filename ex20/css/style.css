@@ -154,3 +154,14 @@ main {
 .anh[data-effect='blur'] {
   --fx-blur: 3px;
 }
+.anh[data-effect='wave'] {
+  filter: url(#song) skewX(6deg);
+}
+.anh[data-effect='mask'] {
+  --fx-contrast: 1.8;
+  --fx-brightness: 0.85;
+}
+.anh[data-effect='alpha'] {
+  --fx-alpha: 0.4;
+}
+
