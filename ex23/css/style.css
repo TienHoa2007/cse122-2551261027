@@ -65,7 +65,8 @@ body {
   transition: transform var(--transition);
 }
 
-.o-anh:hover img {
+.o-anh:hover img,
+.o-anh:focus-within img {
   transform: scale(1.12);
 }
 
