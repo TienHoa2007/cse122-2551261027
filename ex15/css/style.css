@@ -67,9 +67,11 @@ body {
 
 .phep-tinh {
   min-height: 22px;
+  max-height: 60px;
   font-size: 16px;
   opacity: 0.75;
   overflow-wrap: anywhere;
+  overflow-y: auto;
 }
 
 .ket-qua {

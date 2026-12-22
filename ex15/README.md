@@ -27,6 +27,15 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 
 - **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để sử dụng máy tính bỏ túi.
 
+## Phím tắt
+
+- `0`–`9`, `.`: nhập số và dấu chấm.
+- `+`, `-`, `*`, `/`, `%`: các phép toán.
+- `(`, `)`: dấu ngoặc.
+- `Enter` hoặc `=`: tính kết quả.
+- `Backspace`: xóa ký tự cuối.
+- `Escape` hoặc `C`: xóa hết.
+
 ## Tệp chính
 
 - `index.html`: cấu trúc màn hình hiển thị và bàn phím máy tính.
