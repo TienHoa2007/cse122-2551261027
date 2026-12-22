@@ -34,3 +34,7 @@ body.bg-1 {
   height: 175px;
   object-fit: cover;
 }
+
+.card-text.fg-3 {
+  color: var(--text-muted);
+}
