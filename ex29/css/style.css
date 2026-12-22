@@ -19,3 +19,13 @@ body {
   background-color: var(--page-bg);
   color: var(--text);
 }
+
+.card {
+  background-color: var(--surface);
+  color: var(--text);
+  border-color: var(--border);
+}
+
+.card h1 {
+  color: var(--text);
+}
