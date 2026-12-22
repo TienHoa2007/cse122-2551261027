@@ -9,3 +9,8 @@
   --on-accent: #ffffff;
   --indicator: #ffffff;
 }
+
+body.bg-1 {
+  background-color: var(--page-bg);
+  color: var(--text);
+}
