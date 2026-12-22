@@ -12,8 +12,9 @@
   --border-input: #ddd6fe;
   --border-row: #ede9fe;
 
-  --bg-delete: #fde2e2;
-  --text-delete: #b91c1c;
+      --bg-delete: #fde2e2;
+    --text-delete: #b91c1c;
+    --border-error: #dc2626;
 
   --shadow: rgba(0, 0, 0, 0.1);
 }
@@ -86,8 +87,12 @@ header p {
 }
 
 .thanh-nhap input:focus {
-  outline: 2px solid var(--purple);
-  border-color: transparent;
+    outline: 2px solid var(--purple);
+    border-color: transparent;
+}
+
+.thanh-nhap input.loi {
+    border-color: var(--border-error);
 }
 
 .thanh-nhap button {
@@ -171,8 +176,19 @@ li.done .ten-viec {
 }
 
 .nut-xoa:focus-visible {
-  outline: 2px solid var(--purple);
-  outline-offset: 2px;
+    outline: 2px solid var(--purple);
+    outline-offset: 2px;
+}
+
+.rong {
+    padding: 14px 0;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    text-align: center;
+}
+
+.rong[hidden] {
+    display: none;
 }
 
 .chan-trang {

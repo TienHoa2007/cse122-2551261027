@@ -28,6 +28,7 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 - **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để sử dụng danh sách việc cần làm.
 
 - **Phím tắt và bàn phím:** Nhấn `Enter` trong ô nhập để thêm việc. Dùng `Tab` để chọn ô đánh dấu, rồi nhấn `Space` hoặc `Enter` để đổi trạng thái hoàn thành.
+- **Lưu dữ liệu:** Danh sách được lưu trong trình duyệt bằng `localStorage`. Tải lại trang sẽ không mất các việc đã thêm.
 
 ## Tệp chính
 
