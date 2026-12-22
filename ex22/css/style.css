@@ -26,6 +26,7 @@ body {
     color: var(--text);
     min-height: 100vh;
     padding: 24px;
+    transition: background 0.4s ease, color 0.4s ease;
 }
 
 .thanh-dau {
@@ -48,6 +49,7 @@ body {
     border-radius: 999px;
     background: var(--border);
     cursor: pointer;
+    transition: background 0.4s ease;
 }
 
 .cong-gat .cham {
@@ -58,6 +60,7 @@ body {
     height: 24px;
     border-radius: 50%;
     background: #ffffff;
+    transition: transform 0.4s ease;
 }
 
 body.toi .cong-gat {
@@ -81,6 +84,7 @@ body.toi .cong-gat .cham {
     border: 1px solid var(--border);
     border-radius: 12px;
     padding: 20px;
+    transition: background 0.4s ease, border-color 0.4s ease;
 }
 
 .the h2 {
@@ -100,6 +104,7 @@ code {
     padding: 2px 6px;
     border-radius: 4px;
     font-family: Consolas, monospace;
+    transition: background 0.4s ease, border-color 0.4s ease;
 }
 
 .chan-trang {
