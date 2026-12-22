@@ -148,3 +148,9 @@ main {
   --fx-shadow-1: 3px 3px 0 var(--color-shadow);
   --fx-shadow-2: 6px 6px 0 var(--color-shadow);
 }
+.anh[data-effect='dropshadow'] {
+  --fx-shadow-1: 0 10px 12px var(--color-shadow);
+}
+.anh[data-effect='blur'] {
+  --fx-blur: 3px;
+}
