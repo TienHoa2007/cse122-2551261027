@@ -28,3 +28,9 @@ body.bg-1 {
   color: var(--text-main);
   border-color: var(--border-color);
 }
+
+.card-img-top {
+  width: 100%;
+  height: 175px;
+  object-fit: cover;
+}
