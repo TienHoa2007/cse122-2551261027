@@ -106,3 +106,19 @@ body {
   font-size: 0.9rem;
   margin-bottom: 24px;
 }
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--color-btn-bg);
+  color: var(--color-text);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: var(--color-primary);
+  color: var(--color-primary-text);
+}
