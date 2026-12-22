@@ -36,3 +36,24 @@ h1 {
     2px 2px 0 #8a6d0b,
     4px 4px 6px rgba(0, 0, 0, 0.3);
 }
+
+.noi-dung {
+  padding: 16px 20px;
+  border: 2px dashed #e07b00;
+  border-radius: 8px;
+}
+
+.noi-dung p {
+  margin: 0 0 12px;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+.noi-dung p:last-child {
+  margin-bottom: 0;
+}
+
+.nhan-do {
+  color: #d32f2f;
+  font-weight: bold;
+}
