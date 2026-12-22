@@ -57,3 +57,10 @@ body {
   box-shadow: 0 4px 14px var(--color-shadow);
 }
 
+.o-anh img {
+  display: block;
+  width: 100%;
+  height: var(--img-height);
+  object-fit: cover;
+}
+
