@@ -34,7 +34,7 @@ Mỗi thư mục `exXX` tương ứng với một bài tập riêng biệt, thư
 
 ## Danh sách bài tập
 
-Có 15 bài tập từ `ex01` đến `ex15`, dùng HTML, CSS và JavaScript cơ bản.
+Có 16 bài tập từ `ex01` đến `ex16`, dùng HTML, CSS và JavaScript cơ bản.
 
 | Bài tập | Chủ đề                      |         Xem          |
 | :-----: | --------------------------- | :------------------: |
@@ -53,6 +53,7 @@ Có 15 bài tập từ `ex01` đến `ex15`, dùng HTML, CSS và JavaScript cơ 
 | `ex13`  | Đồng hồ điện tử             | [Ảnh](docs/ex13.png) |
 | `ex14`  | 6 kỳ quan thiên nhiên       | [Ảnh](docs/ex14.png) |
 | `ex15`  | Máy tính bỏ túi             | [Ảnh](docs/ex15.png) |
+| `ex16`  | Danh sách việc cần làm     | [Ảnh](docs/ex16.png) |
 
 ## Minh họa kết quả
 
@@ -160,6 +161,13 @@ Nhấn vào từng mục để xem ảnh chụp màn hình.
 <summary><b>Bài tập ex15 — Máy tính bỏ túi</b></summary>
 
 ![Kết quả ex15](docs/ex15.png)
+
+</details>
+
+<details>
+<summary><b>Bài tập ex16 — Danh sách việc cần làm</b></summary>
+
+![Kết quả ex16](docs/ex16.png)
 
 </details>
 
