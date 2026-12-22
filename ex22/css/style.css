@@ -101,3 +101,10 @@ code {
     border-radius: 4px;
     font-family: Consolas, monospace;
 }
+
+.chan-trang {
+    max-width: 900px;
+    margin: 24px auto 0;
+    font-size: 14px;
+    opacity: 0.8;
+}
