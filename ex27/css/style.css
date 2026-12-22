@@ -10,3 +10,8 @@
   --accent-blue-soft: #cfeaff;
   --button-text: #ffffff;
 }
+
+body.bg-1 {
+  background-color: var(--page-bg);
+  color: var(--text-main);
+}
