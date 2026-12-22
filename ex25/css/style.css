@@ -31,3 +31,15 @@ footer {
   background-color: var(--footer-background);
   color: var(--footer-text);
 }
+
+@media (max-width: 767.98px) {
+  .hero {
+    padding: 1rem;
+  }
+  .hero-title {
+    font-size: 1.75rem;
+  }
+  .card-img-top {
+    height: 220px;
+  }
+}
