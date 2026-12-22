@@ -25,6 +25,8 @@
             type="button"
             data-bs-toggle="drawer"
             data-bs-target="#menu"
+            aria-controls="menu"
+            aria-label="Mở menu"
           >
             <span class="navbar-toggler-icon"></span>
           </button>
@@ -46,7 +48,7 @@
             <div class="drawer-body">
               <ul class="nav navbar-nav ms-auto">
                 <li class="nav-item">
-                  <a class="nav-link active" href="#"
+                  <a class="nav-link active" aria-current="page" href="#"
                     >Trang chủ</a
                   >
                 </li>
@@ -71,7 +73,7 @@
         </p>
       </section>
 
-      <section class="row g-7" id="destinations">
+      <section class="row g-7" id="destinations" aria-label="Điểm đến nổi bật">
         <div class="md:col-4">
           <article class="card h-100 shadow-sm">
             <img
