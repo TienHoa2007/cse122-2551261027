@@ -1,103 +1,112 @@
 :root {
-    --purple: #6d28d9;
-    --purple-border: #a78bfa;
-    --text-on-purple: #ffffff;
+  --purple: #6d28d9;
+  --purple-border: #a78bfa;
+  --text-on-purple: #ffffff;
 
-    --bg-page: #f5f3ff;
-    --bg-card: #ffffff;
-    --text-primary: #1f2937;
-    --text-secondary: #6b7280;
-    --text-done: #9ca3af;
+  --bg-page: #f5f3ff;
+  --bg-card: #ffffff;
+  --text-primary: #1f2937;
+  --text-secondary: #6b7280;
+  --text-done: #9ca3af;
 
-    --border-input: #ddd6fe;
-    --border-row: #ede9fe;
+  --border-input: #ddd6fe;
+  --border-row: #ede9fe;
 
-    --bg-delete: #fde2e2;
-    --text-delete: #b91c1c;
+  --bg-delete: #fde2e2;
+  --text-delete: #b91c1c;
 
-    --shadow: rgba(0, 0, 0, 0.1);
+  --shadow: rgba(0, 0, 0, 0.1);
 }
 
 * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-    background: var(--bg-page);
-    color: var(--text-primary);
-    min-height: 100vh;
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    sans-serif;
+  background: var(--bg-page);
+  color: var(--text-primary);
+  min-height: 100vh;
 }
 
 main {
-    display: flex;
-    justify-content: center;
-    padding: 40px 16px;
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px;
 }
 
 .ung-dung {
-    width: 600px;
-    background: var(--bg-card);
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 14px 34px var(--shadow);
+  width: 600px;
+  background: var(--bg-card);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 14px 34px var(--shadow);
 }
 
 header {
-    background: var(--purple);
-    color: var(--text-on-purple);
-    padding: 18px 24px;
+  background: var(--purple);
+  color: var(--text-on-purple);
+  padding: 18px 24px;
 }
 
 header h1 {
-    font-size: 1.5rem;
+  font-size: 1.5rem;
 }
 
 header p {
-    font-size: 0.9rem;
-    margin-top: 4px;
-    opacity: 0.9;
+  font-size: 0.9rem;
+  margin-top: 4px;
+  opacity: 0.9;
 }
 
 .khu-nhap {
-    padding: 20px 24px;
-    border-bottom: 1px solid var(--border-row);
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--border-row);
 }
 
 .thanh-nhap {
-    display: flex;
-    gap: 12px;
+  display: flex;
+  gap: 12px;
 }
 
 .thanh-nhap input {
-    flex: 1;
-    padding: 12px 16px;
-    font-size: 1rem;
-    color: var(--text-primary);
-    background: var(--bg-card);
-    border: 1px solid var(--border-input);
-    border-radius: 8px;
+  flex: 1;
+  padding: 12px 16px;
+  font-size: 1rem;
+  color: var(--text-primary);
+  background: var(--bg-card);
+  border: 1px solid var(--border-input);
+  border-radius: 8px;
 }
 
 .thanh-nhap input:focus {
-    outline: 2px solid var(--purple);
-    border-color: transparent;
+  outline: 2px solid var(--purple);
+  border-color: transparent;
 }
 
 .thanh-nhap button {
-    padding: 0 22px;
-    font-size: 1rem;
-    color: var(--text-on-purple);
-    background: var(--purple);
-    border: none;
-    border-radius: 8px;
-    cursor: pointer;
+  padding: 0 22px;
+  font-size: 1rem;
+  color: var(--text-on-purple);
+  background: var(--purple);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
 }
 
 .thanh-nhap button:hover {
-    opacity: 0.9;
+  opacity: 0.9;
+}
+
+.thanh-nhap button:focus-visible {
+  outline: 2px solid var(--purple);
+  outline-offset: 2px;
 }
 
 .khu-danh-sach {
@@ -105,88 +114,101 @@ header p {
 }
 
 ul {
-    list-style: none;
+  list-style: none;
 }
 
 li {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    padding: 14px 0;
-    border-bottom: 1px dashed var(--border-row);
-    cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px dashed var(--border-row);
+  cursor: pointer;
 }
 
 li:last-child {
-    border-bottom: none;
+  border-bottom: none;
 }
 
 .o-kiem {
-    flex-shrink: 0;
-    width: 24px;
-    height: 24px;
-    border: 2px solid var(--purple-border);
-    border-radius: 6px;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--purple-border);
+  border-radius: 6px;
+}
+
+.o-kiem:focus-visible {
+  outline: 2px solid var(--purple);
+  outline-offset: 2px;
 }
 
 .ten-viec {
-    flex: 1;
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 li.done .o-kiem {
-    background: var(--purple);
-    border-color: var(--purple);
+  background: var(--purple);
+  border-color: var(--purple);
 }
 
 li.done .ten-viec {
-    text-decoration: line-through;
-    color: var(--text-done);
+  text-decoration: line-through;
+  color: var(--text-done);
 }
 
 .nut-xoa {
-    padding: 5px 12px;
-    font-size: 0.9rem;
-    color: var(--text-delete);
-    background: var(--bg-delete);
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
+  padding: 5px 12px;
+  font-size: 0.9rem;
+  color: var(--text-delete);
+  background: var(--bg-delete);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.nut-xoa:focus-visible {
+  outline: 2px solid var(--purple);
+  outline-offset: 2px;
 }
 
 .chan-trang {
-    padding: 14px 24px;
-    font-size: 0.85rem;
-    color: var(--text-secondary);
-    border-top: 1px solid var(--border-row);
+  padding: 14px 24px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  border-top: 1px solid var(--border-row);
 }
 
 .an-nhan {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip: rect(0 0 0 0);
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
 }
 
 @media (max-width: 640px) {
-    main {
-        padding: 16px 12px;
-    }
+  main {
+    padding: 16px 12px;
+  }
 
-    .ung-dung {
-        width: 100%;
-    }
+  .ung-dung {
+    width: 100%;
+  }
 
-    header h1 {
-        font-size: 1.25rem;
-    }
+  header h1 {
+    font-size: 1.25rem;
+  }
 
-    .khu-nhap,
-    .khu-danh-sach,
-    .chan-trang {
-        padding-left: 16px;
-        padding-right: 16px;
-    }
+  .khu-nhap,
+  .khu-danh-sach,
+  .chan-trang {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
 }
 
 @media (prefers-color-scheme: dark) {
