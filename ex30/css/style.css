@@ -1,0 +1,14 @@
+:root {
+  --blue: #0d86ff;
+  --green: #00a758;
+  --yellow: #ffc800;
+  --red: #dc2c45;
+  --cyan: #00b4ef;
+  --white: #ffffff;
+  --black: #17191c;
+  --light-gray: #f5f6f8;
+  --page-bg: var(--light-gray);
+  --card-bg: var(--white);
+  --text-color: var(--black);
+  --sidebar-bg: var(--black);
+}
