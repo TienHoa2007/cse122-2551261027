@@ -29,3 +29,11 @@ body {
 .card h1 {
   color: var(--text);
 }
+
+.table > :not(caption) > * > * {
+  background-color: var(--surface);
+  color: var(--text);
+  border-color: var(--border);
+  box-shadow: none;
+  white-space: nowrap;
+}
