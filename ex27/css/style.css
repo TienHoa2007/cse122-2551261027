@@ -1,0 +1,12 @@
+:root {
+  --page-bg: #f6f7f9;
+  --surface: #ffffff;
+  --text-main: #212529;
+  --text-muted: #5c636a;
+  --border-color: #dee2e6;
+  --accent-red: #c41e3a;
+  --accent-red-hover: #a01830;
+  --accent-blue: #0a66b5;
+  --accent-blue-soft: #cfeaff;
+  --button-text: #ffffff;
+}
