@@ -26,3 +26,8 @@ body {
   height: 180px;
   object-fit: cover;
 }
+
+footer {
+  background-color: var(--footer-background);
+  color: var(--footer-text);
+}
