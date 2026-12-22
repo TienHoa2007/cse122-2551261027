@@ -20,7 +20,7 @@ Muốn chạy bằng web server cục bộ (cần Python 3), thực hiện:
 py -m http.server 8000
 ```
 
-Sau đó mở [http://localhost:8000/ex16/](http://localhost:8000/ex16/) trong trình duyệt. Đổi `ex16` thành thư mục bài tập muốn xem (ví dụ `ex17`). Dừng server bằng `Ctrl+C`.
+Sau đó mở [http://localhost:8000/ex17/](http://localhost:8000/ex17/) trong trình duyệt. Đổi `ex17` thành thư mục bài tập muốn xem (ví dụ `ex17`). Dừng server bằng `Ctrl+C`.
 
 ## Cấu trúc thư mục
 
@@ -34,7 +34,7 @@ Mỗi thư mục `exXX` tương ứng với một bài tập riêng biệt, thư
 
 ## Danh sách bài tập
 
-Có 16 bài tập từ `ex01` đến `ex16`, dùng HTML, CSS và JavaScript cơ bản.
+Có 17 bài tập từ `ex01` đến `ex17`, dùng HTML, CSS và JavaScript cơ bản.
 
 | Bài tập | Chủ đề                      |         Xem          |
 | :-----: | --------------------------- | :------------------: |
@@ -54,6 +54,7 @@ Có 16 bài tập từ `ex01` đến `ex16`, dùng HTML, CSS và JavaScript cơ 
 | `ex14`  | 6 kỳ quan thiên nhiên       | [Ảnh](docs/ex14.png) |
 | `ex15`  | Máy tính bỏ túi             | [Ảnh](docs/ex15.png) |
 | `ex16`  | Danh sách việc cần làm      | [Ảnh](docs/ex16.png) |
+| `ex17`  | Đăng ký tài khoản           | [Ảnh](docs/ex17.png) |
 
 ## Minh họa kết quả
 
@@ -168,6 +169,13 @@ Nhấn vào từng mục để xem ảnh chụp màn hình.
 <summary><b>Bài tập ex16 — Danh sách việc cần làm</b></summary>
 
 ![Kết quả ex16](docs/ex16.png)
+
+</details>
+
+<details>
+<summary><b>Bài tập ex17 — Đăng ký tài khoản</b></summary>
+
+![Kết quả ex17](docs/ex17.png)
 
 </details>
 
