@@ -96,3 +96,13 @@ body {
   color: var(--color-text-muted);
   margin-left: 4px;
 }
+
+.features {
+  list-style: none;
+  flex: 1;
+  display: grid;
+  gap: 10px;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 24px;
+}
