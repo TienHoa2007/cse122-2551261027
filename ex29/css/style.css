@@ -46,3 +46,6 @@ body {
 .table-striped > tbody > tr:nth-child(odd) > * {
   background-color: var(--stripe);
 }
+.table-hover > tbody > tr:hover > * {
+  background-color: var(--hover);
+}
