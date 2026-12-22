@@ -102,3 +102,13 @@ h1 span {
     columns: 1;
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #1a1714;
+    --color-text: #e8e3dc;
+    --color-primary: #ff8a3d;
+    --color-green: #66bb6a;
+    --color-green-bg: #16241a;
+  }
+}
