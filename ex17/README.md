@@ -26,6 +26,7 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
   ```
 
 - **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem và kiểm tra biểu mẫu đăng ký. Nhấn `Enter` trong ô nhập để gửi biểu mẫu.
+- **Thông báo và làm mới:** Lỗi/hợp lệ hiện ngay dưới từng ô. Khi đăng ký thành công, trang hiện thông báo nội tuyến và tự xoá biểu mẫu để nhập lại.
 
 ## Tệp chính
 

@@ -20,7 +20,10 @@
             type="text"
             id="hoten"
             name="hoten"
+            required
+            minlength="2"
             autocomplete="name"
+            aria-required="true"
             aria-describedby="tb-hoten"
           />
           <div class="tb" id="tb-hoten" aria-live="polite"></div>
@@ -29,10 +32,12 @@
         <section class="truong">
           <label for="email">Email</label>
           <input
-            type="text"
+            type="email"
             id="email"
             name="email"
+            required
             autocomplete="email"
+            aria-required="true"
             aria-describedby="tb-email"
           />
           <div class="tb" id="tb-email" aria-live="polite"></div>
@@ -44,7 +49,10 @@
             type="password"
             id="matkhau"
             name="matkhau"
+            required
+            minlength="6"
             autocomplete="new-password"
+            aria-required="true"
             aria-describedby="tb-matkhau"
           />
           <div class="tb" id="tb-matkhau" aria-live="polite"></div>
@@ -56,11 +64,22 @@
             type="password"
             id="xacnhan"
             name="xacnhan"
+            required
+            minlength="6"
             autocomplete="new-password"
+            aria-required="true"
             aria-describedby="tb-xacnhan"
           />
           <div class="tb" id="tb-xacnhan" aria-live="polite"></div>
         </section>
+
+        <p
+          class="thanh-cong"
+          id="tb-thanh-cong"
+          role="status"
+          aria-live="polite"
+          hidden
+        ></p>
 
         <button type="submit">Đăng ký</button>
       </form>
