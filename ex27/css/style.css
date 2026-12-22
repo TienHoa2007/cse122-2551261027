@@ -15,3 +15,8 @@ body.bg-1 {
   background-color: var(--page-bg);
   color: var(--text-main);
 }
+
+.page-title.fg-danger {
+  color: var(--accent-red);
+  margin-bottom: 1.5rem;
+}
