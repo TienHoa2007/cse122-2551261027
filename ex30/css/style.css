@@ -17,3 +17,8 @@ body {
   background-color: var(--page-bg);
   color: var(--text-color);
 }
+
+.sidebar {
+  width: 230px;
+  background-color: var(--sidebar-bg);
+}
