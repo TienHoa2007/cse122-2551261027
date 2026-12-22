@@ -62,5 +62,6 @@ body {
   width: 100%;
   height: var(--img-height);
   object-fit: cover;
+  transition: transform var(--transition);
 }
 
