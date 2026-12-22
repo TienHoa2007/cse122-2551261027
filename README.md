@@ -20,7 +20,7 @@ Muốn chạy bằng web server cục bộ (cần Python 3), thực hiện:
 py -m http.server 8000
 ```
 
-Sau đó mở [http://localhost:8000/ex13/](http://localhost:8000/ex13/) trong trình duyệt. Đổi `ex13` thành thư mục bài tập muốn xem. Dừng server bằng `Ctrl+C`.
+Sau đó mở [http://localhost:8000/ex16/](http://localhost:8000/ex16/) trong trình duyệt. Đổi `ex16` thành thư mục bài tập muốn xem (ví dụ `ex17`). Dừng server bằng `Ctrl+C`.
 
 ## Cấu trúc thư mục
 
@@ -53,7 +53,7 @@ Có 16 bài tập từ `ex01` đến `ex16`, dùng HTML, CSS và JavaScript cơ 
 | `ex13`  | Đồng hồ điện tử             | [Ảnh](docs/ex13.png) |
 | `ex14`  | 6 kỳ quan thiên nhiên       | [Ảnh](docs/ex14.png) |
 | `ex15`  | Máy tính bỏ túi             | [Ảnh](docs/ex15.png) |
-| `ex16`  | Danh sách việc cần làm     | [Ảnh](docs/ex16.png) |
+| `ex16`  | Danh sách việc cần làm      | [Ảnh](docs/ex16.png) |
 
 ## Minh họa kết quả
 
