@@ -42,3 +42,7 @@ body {
   background-color: var(--header-bg);
   color: var(--header-text);
 }
+
+.table-striped > tbody > tr:nth-child(odd) > * {
+  background-color: var(--stripe);
+}
