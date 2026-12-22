@@ -26,3 +26,9 @@ body {
   background-color: var(--blue);
   color: var(--white);
 }
+
+.card,
+.list-group-item {
+  background-color: var(--card-bg);
+  color: var(--text-color);
+}
