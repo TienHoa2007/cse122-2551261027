@@ -39,4 +39,14 @@ body {
   .club-card .card-body {
     padding: 1rem;
   }
+
+  .form-actions {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 0.5rem;
+  }
+
+  .form-actions .me-3 {
+    margin-right: 0;
+  }
 }
