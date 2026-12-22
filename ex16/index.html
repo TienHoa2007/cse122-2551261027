@@ -1,36 +1,44 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Danh sách việc cần làm</title>
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
     <main>
-        <article class="ung-dung">
-            <header>
-                <h1>Danh sách việc cần làm</h1>
-                <p>Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript.</p>
-            </header>
+      <article class="ung-dung">
+        <header>
+          <h1>Danh sách việc cần làm</h1>
+          <p>
+            Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng
+            JavaScript.
+          </p>
+        </header>
 
-            <section class="khu-nhap">
-                <form class="thanh-nhap" id="form-them">
-                    <label for="o-nhap" class="an-nhan">Tên công việc mới</label>
-                    <input type="text" id="o-nhap" placeholder="Nhập việc cần làm..." autocomplete="off">
-                    <button type="submit">Thêm</button>
-                </form>
-            </section>
+        <section class="khu-nhap">
+          <form class="thanh-nhap" id="form-them">
+            <label for="o-nhap" class="an-nhan">Tên công việc mới</label>
+            <input
+              type="text"
+              id="o-nhap"
+              placeholder="Nhập việc cần làm..."
+              autocomplete="off"
+            />
+            <button type="submit">Thêm</button>
+          </form>
+        </section>
 
-            <section class="khu-danh-sach">
-                <ul id="danh-sach"></ul>
-            </section>
+        <section class="khu-danh-sach">
+          <ul id="danh-sach"></ul>
+        </section>
 
-            <footer class="chan-trang" id="chan-trang">
-                Còn 0 việc chưa hoàn thành
-            </footer>
-        </article>
-    <script src="js/script.js"></script>
+        <footer class="chan-trang" id="chan-trang">
+          Còn 0 việc chưa hoàn thành
+        </footer>
+      </article>
+      <script src="js/script.js"></script>
     </main>
-</body>
+  </body>
 </html>
