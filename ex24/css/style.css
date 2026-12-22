@@ -83,6 +83,11 @@ body {
   margin-top: 12px;
 }
 
+.plan:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-hot);
+}
+
 .price {
   margin: 6px 0 18px;
 }
@@ -118,6 +123,10 @@ body {
   text-decoration: none;
 }
 
+.btn:hover {
+  filter: brightness(0.95);
+}
+
 .btn-primary {
   background: var(--color-primary);
   color: var(--color-primary-text);
@@ -127,4 +136,8 @@ body {
   border: 2px solid var(--color-primary);
   transform: translateY(-10px);
   box-shadow: var(--shadow-hot);
+}
+
+.plan.hot:hover {
+  transform: translateY(-16px);
 }
