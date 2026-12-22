@@ -37,3 +37,8 @@ body {
   box-shadow: none;
   white-space: nowrap;
 }
+
+.table > thead > tr > th {
+  background-color: var(--header-bg);
+  color: var(--header-text);
+}
