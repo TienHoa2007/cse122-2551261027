@@ -12,3 +12,8 @@
   --text-color: var(--black);
   --sidebar-bg: var(--black);
 }
+
+body {
+  background-color: var(--page-bg);
+  color: var(--text-color);
+}
