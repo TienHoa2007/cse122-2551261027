@@ -30,3 +30,7 @@ body {
   color: var(--text-color);
   border-color: var(--border-color);
 }
+
+.club-card .form-control:focus {
+  border-color: var(--primary-color);
+}
