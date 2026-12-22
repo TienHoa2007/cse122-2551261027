@@ -152,3 +152,17 @@ img {
   text-align: center;
 }
 
+.quang-cao {
+  grid-area: qc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--ads-gap);
+  padding: 20px 10px;
+}
+
+.quang-cao img {
+  width: 140px;
+  height: auto;
+}
+
