@@ -21,3 +21,6 @@ body.bg-1 {
 h1.fg-primary {
   color: var(--primary);
 }
+#trinh {
+  --bs-carousel-indicator-bg: var(--indicator);
+}
