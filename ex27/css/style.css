@@ -20,3 +20,11 @@ body.bg-1 {
   color: var(--accent-red);
   margin-bottom: 1.5rem;
 }
+
+.card,
+.accordion-item,
+.dialog {
+  background-color: var(--surface);
+  color: var(--text-main);
+  border-color: var(--border-color);
+}
