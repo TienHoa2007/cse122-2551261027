@@ -84,3 +84,8 @@ body {
   );
 }
 
+.lop-phu strong {
+  display: block;
+  font-size: 0.95rem;
+}
+
