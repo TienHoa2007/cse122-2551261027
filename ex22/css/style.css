@@ -113,3 +113,15 @@ code {
     font-size: 14px;
     opacity: 0.8;
 }
+
+@media (max-width: 600px) {
+    body {
+        padding: 16px;
+    }
+    .thanh-dau h1 {
+        font-size: 20px;
+    }
+    .the {
+        padding: 16px;
+    }
+}
