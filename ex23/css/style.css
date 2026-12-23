@@ -100,3 +100,8 @@ body {
     opacity var(--transition);
 }
 
+.o-anh:hover .lop-phu span {
+  max-height: 3em;
+  opacity: 1;
+}
+
