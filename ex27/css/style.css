@@ -62,3 +62,18 @@ body.bg-1 {
     height: 160px;
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page-bg: #121417;
+    --surface: #1d2025;
+    --text-main: #e9ecef;
+    --text-muted: #adb5bd;
+    --border-color: #373b42;
+    --accent-red: #ff6b7f;
+    --accent-red-hover: #ff8a9a;
+    --accent-blue: #8ccaff;
+    --accent-blue-soft: #12354f;
+    --button-text: #1a0b0e;
+  }
+}
