@@ -119,8 +119,14 @@ body {
 }
 
 @media (max-width: 560px) {
+  body {
+    padding: 16px;
+  }
   .gallery {
     grid-template-columns: 1fr;
+  }
+  .page-header h1 {
+    font-size: 1.4rem;
   }
 }
 
