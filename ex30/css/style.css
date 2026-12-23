@@ -76,3 +76,26 @@ body {
 .badge.theme-warning {
   color: var(--black);
 }
+
+@media (max-width: 767.98px) {
+  .layout {
+    align-content: flex-start;
+  }
+  .sidebar {
+    width: 100%;
+  }
+  main.col {
+    flex-basis: 100%;
+  }
+  .sidebar .nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .sidebar .nav-link.w-100 {
+    width: auto;
+  }
+  .page-header {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+}
