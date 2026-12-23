@@ -130,3 +130,13 @@ body {
   }
 }
 
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #0f172a;
+    --color-surface: #1e293b;
+    --color-text: #f1f5f9;
+    --color-text-muted: #94a3b8;
+    --color-overlay-end: rgba(0, 0, 0, 0.85);
+    --color-shadow: rgba(0, 0, 0, 0.6);
+  }
+}
