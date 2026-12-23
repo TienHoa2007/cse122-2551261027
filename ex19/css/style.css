@@ -33,12 +33,12 @@ h1 {
   font-size: 28px;
   color: #c9a227;
   text-shadow:
-    2px 2px 0 #8a6d0b,
-    4px 4px 6px rgba(0, 0, 0, 0.3);
+    1px 1px 0 #ffffff,
+    2px 2px 4px rgba(0, 0, 0, 0.25);
 }
 
 .noi-dung {
-  padding: 16px 20px;
+  padding: 20px;
   border: 2px dashed #e07b00;
   border-radius: 8px;
 }
