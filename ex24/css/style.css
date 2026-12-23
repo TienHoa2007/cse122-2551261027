@@ -154,7 +154,9 @@ body {
   .plans {
     grid-template-columns: 1fr;
   }
-  .plan.hot {
+
+  .plan.hot,
+  .plan.hot:hover {
     transform: none;
   }
 }
