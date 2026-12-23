@@ -9,8 +9,10 @@
   --color-badge-text: #4338ca;
   --color-badge-bg: #eef2ff;
   --color-btn-bg: #eff2f7;
+  --color-price-text: #1e293b;
+  --color-price-unit: #64748b;
   --shadow-card: 0 4px 14px rgba(30, 36, 56, 0.08);
-  --shadow-hot: 0 16px 36px rgba(79, 70, 229, 0.22);
+  --shadow-hot: 0 18px 40px rgba(79, 70, 229, 0.22);
 }
 
 * {
@@ -93,15 +95,17 @@ body {
 
 .price {
   margin: 6px 0 18px;
+  color: var(--color-price-text);
 }
 
 .price strong {
-  font-size: 2.2rem;
+  font-size: 36px;
+  font-weight: 800;
 }
 
 .price span {
-  font-size: 0.85rem;
-  color: var(--color-text-muted);
+  font-size: 14px;
+  color: var(--color-price-unit);
   margin-left: 4px;
 }
 
@@ -165,7 +169,9 @@ body {
     --color-badge-bg: #2a2d5c;
     --color-badge-text: #c7d2fe;
     --color-btn-bg: #272c47;
+    --color-price-text: #eef0fa;
+    --color-price-unit: #9aa3bd;
     --shadow-card: 0 4px 14px rgba(0, 0, 0, 0.4);
-    --shadow-hot: 0 16px 36px rgba(79, 70, 229, 0.35);
+    --shadow-hot: 0 18px 40px rgba(79, 70, 229, 0.35);
   }
 }
