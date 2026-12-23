@@ -46,3 +46,12 @@ figcaption h5 {
   background: var(--accent);
   color: var(--on-accent);
 }
+
+@media (max-width: 576px) {
+  h1 {
+    font-size: 1.75rem;
+  }
+  .carousel-item > figcaption {
+    font-size: 0.8rem;
+  }
+}
