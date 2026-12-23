@@ -154,3 +154,17 @@ body {
     transform: none;
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #0f1220;
+    --color-surface: #1a1e33;
+    --color-text: #eef0fa;
+    --color-text-muted: #9aa3bd;
+    --color-border: #2c3250;
+    --color-badge-bg: #2a2d5c;
+    --color-btn-bg: #272c47;
+    --shadow-card: 0 4px 14px rgba(0, 0, 0, 0.4);
+    --shadow-hot: 0 16px 36px rgba(79, 70, 229, 0.35);
+  }
+}
