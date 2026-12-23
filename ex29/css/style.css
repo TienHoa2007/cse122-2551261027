@@ -89,3 +89,15 @@ body {
     text-align: center;
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page-bg: #111318;
+    --surface: #1b1e24;
+    --text: #e8eaed;
+    --border: #353a43;
+    --header-bg: #000000;
+    --stripe: #22262e;
+    --hover: #2b3442;
+  }
+}
