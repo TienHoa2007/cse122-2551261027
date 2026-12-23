@@ -200,3 +200,35 @@ main {
   color: var(--color-accent-text);
 }
 
+@media (max-width: 600px) {
+  .dau-trang h1 {
+    font-size: 1.25rem;
+  }
+  .chu-nghe-thuat {
+    font-size: 1.5rem;
+  }
+  .thanh-nut button {
+    padding: 0.4rem 0.7rem;
+    font-size: 0.85rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anh,
+  .thanh-nut button {
+    transition: none;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #05090c;
+    --color-text: #e6edf3;
+    --color-btn-bg: #1c2226;
+    --color-btn-border: #30363d;
+    --color-btn-text: #e6edf3;
+    --color-btn-hover: #272f35;
+    color-scheme: dark;
+  }
+}
+
