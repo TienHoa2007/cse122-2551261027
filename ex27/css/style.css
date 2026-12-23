@@ -38,3 +38,13 @@ body.bg-1 {
 .card-text.fg-3 {
   color: var(--text-muted);
 }
+
+.card .btn-solid {
+  background-color: var(--accent-red);
+  border-color: var(--accent-red);
+  color: var(--button-text);
+}
+.card .btn-solid:hover {
+  background-color: var(--accent-red-hover);
+  border-color: var(--accent-red-hover);
+}
