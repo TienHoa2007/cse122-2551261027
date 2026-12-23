@@ -9,6 +9,11 @@ function apDungGiaoDien(laToi) {
         : "Đây là giao diện ở chế độ SÁNG (đang bật).";
 }
 
+const daLuu = localStorage.getItem("giaoDien");
+apDungGiaoDien(daLuu === "toi");
+
 nutGat.addEventListener("click", function () {
-    apDungGiaoDien(!document.body.classList.contains("toi"));
+    const laToi = !document.body.classList.contains("toi");
+    apDungGiaoDien(laToi);
+    localStorage.setItem("giaoDien", laToi ? "toi" : "sang");
 });
