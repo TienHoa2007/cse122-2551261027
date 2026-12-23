@@ -52,7 +52,8 @@ body {
     transition: background 0.4s ease;
 }
 
-.cong-gat .cham {
+.cong-gat::after {
+    content: "";
     position: absolute;
     top: 4px;
     left: 4px;
@@ -67,7 +68,7 @@ body.toi .cong-gat {
     background: var(--nhan);
 }
 
-body.toi .cong-gat .cham {
+body.toi .cong-gat::after {
     transform: translateX(32px);
 }
 
