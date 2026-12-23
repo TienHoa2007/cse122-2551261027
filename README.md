@@ -34,7 +34,7 @@ Mỗi thư mục `exXX` tương ứng với một bài tập riêng biệt, thư
 
 ## Danh sách bài tập
 
-Có 19 bài tập từ `ex01` đến `ex19`, dùng HTML, CSS và JavaScript cơ bản.
+Có 20 bài tập từ `ex01` đến `ex20`, dùng HTML, CSS và JavaScript cơ bản.
 
 | Bài tập | Chủ đề                      |         Xem          |
 | :-----: | --------------------------- | :------------------: |
@@ -57,6 +57,7 @@ Có 19 bài tập từ `ex01` đến `ex19`, dùng HTML, CSS và JavaScript cơ 
 | `ex17`  | Đăng ký tài khoản           | [Ảnh](docs/ex17.png) |
 | `ex18`  | Bông điên điển              | [Ảnh](docs/ex18.png) |
 | `ex19`  | Mũi Né – Huyền bí và quyến rũ | [Ảnh](docs/ex19.png) |
+| `ex20`  | Hiệu ứng ảnh CSS3             | [Ảnh](docs/ex20.png) |
 
 ## Minh họa kết quả
 
@@ -192,6 +193,13 @@ Nhấn vào từng mục để xem ảnh chụp màn hình.
 <summary><b>Bài tập ex19 — Mũi Né – Huyền bí và quyến rũ</b></summary>
 
 ![Kết quả ex19](docs/ex19.png)
+
+</details>
+
+<details>
+<summary><b>Bài tập ex20 — Hiệu ứng ảnh CSS3</b></summary>
+
+![Kết quả ex20](docs/ex20.png)
 
 </details>
 
