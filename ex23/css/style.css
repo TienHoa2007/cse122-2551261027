@@ -105,3 +105,10 @@ body {
   opacity: 1;
 }
 
+@media (hover: none) {
+  .lop-phu span {
+    max-height: 3em;
+    opacity: 1;
+  }
+}
+
