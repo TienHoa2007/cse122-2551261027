@@ -37,3 +37,18 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
   ```
 - **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem trang.
 
+## Tệp chính
+
+- `index.html`: Cấu trúc trang giới thiệu du lịch CSE.TLU Travel.
+- `css/style.css`: Tùy chỉnh giao diện bổ sung cho Bootstrap.
+
+## Nguồn ảnh
+
+- `vinhhalong`: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYnvA3eSYdEnDgGXoeykNg8FM56gjIzlbZxoj-j9RfyKFWYXVvplhXrgrN&s=10
+- `thac`: https://booking.pystravel.vn/uploads/posts/avatar/1691666247.jpg
+- `fansipan`: https://media-cdn-v2.laodong.vn/storage/newsportal/2020/1/9/777607/Dinh-Fansipan---Anh-.jpg
+
+## Tác giả
+
+- **Mã sinh viên:** `2551261027`
+- **GitHub:** [TienHoa2007/cse122-2551261027](https://github.com/TienHoa2007/cse122-2551261027)
