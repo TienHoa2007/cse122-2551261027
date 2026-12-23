@@ -10,7 +10,8 @@ function apDungGiaoDien(laToi) {
 }
 
 const daLuu = localStorage.getItem("giaoDien");
-apDungGiaoDien(daLuu === "toi");
+const maySuDungToi = window.matchMedia("(prefers-color-scheme: dark)").matches;
+apDungGiaoDien(daLuu ? daLuu === "toi" : maySuDungToi);
 
 nutGat.addEventListener("click", function () {
     const laToi = !document.body.classList.contains("toi");
