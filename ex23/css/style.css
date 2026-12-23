@@ -89,3 +89,14 @@ body {
   font-size: 0.95rem;
 }
 
+.lop-phu span {
+  display: block;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  font-size: 0.8rem;
+  transition:
+    max-height var(--transition),
+    opacity var(--transition);
+}
+
