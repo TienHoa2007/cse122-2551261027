@@ -99,3 +99,12 @@ body {
     gap: 1rem;
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page-bg: #101214;
+    --card-bg: #1d2025;
+    --text-color: #e9ecef;
+    --sidebar-bg: #08090a;
+  }
+}
