@@ -55,3 +55,15 @@ figcaption h5 {
     font-size: 0.8rem;
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page-bg: #121417;
+    --surface: #1d2025;
+    --text: #e9ecef;
+    --border: #3a3f46;
+    --primary: #6cb6ff;
+    --accent: #3395ff;
+    --on-accent: #08111c;
+  }
+}
