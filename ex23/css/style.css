@@ -118,3 +118,9 @@ body {
   }
 }
 
+@media (max-width: 560px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
