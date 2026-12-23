@@ -53,3 +53,12 @@ body.bg-1 {
   background-color: var(--accent-blue-soft);
   color: var(--accent-blue);
 }
+
+@media (max-width: 575.98px) {
+  .page-title {
+    font-size: 1.5rem;
+  }
+  .card-img-top {
+    height: 160px;
+  }
+}
