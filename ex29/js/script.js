@@ -14,5 +14,8 @@ pages.forEach((page, i) => {
 
     page.classList.add('active');
     page.firstElementChild.setAttribute('aria-current', 'page');
+
+    prev.classList.toggle('disabled', i === 0);
+    next.classList.toggle('disabled', i === pages.length - 1);
   });
 });
