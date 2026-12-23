@@ -15,3 +15,25 @@ Trang giới thiệu các điểm du lịch Việt Nam (CSE.TLU Travel) sử d�
 - **Bootstrap Grid 12 cột**: Bố cục thẻ điểm đến bằng `.row` và `.md:col-4` với khoảng cách `.g-7`.
 - **Bootstrap Card & Utilities**: Thẻ `.card` với `.h-100`, `.shadow-sm`, `.rounded-5`.
 
+## Cài đặt
+
+Không cần cài đặt thư viện hay công cụ build. Để chạy trang và tự động tải lại khi chỉnh sửa:
+
+1. Mở thư mục bài tập bằng Visual Studio Code.
+2. Cài đặt extension **Live Server** (tác giả: _Ritwick Dey_) từ mục Extensions (`Ctrl + Shift + X`).
+
+## Cách sử dụng
+
+- **Chạy bằng Live Server (khuyên dùng):** Mở `index.html`, nhấn **Go Live** ở góc dưới bên phải VS Code hoặc chuột phải vào file và chọn **Open with Live Server**.
+- **Chạy nhanh bằng dòng lệnh:**
+  ```bash
+  cd ex25
+  npx live-server
+  ```
+  _(Nếu dùng PowerShell trên Windows bị chặn script, chạy `npx.cmd live-server` hoặc dùng Git Bash / Command Prompt)._
+  Hoặc dùng Python:
+  ```bash
+  python -m http.server 5500
+  ```
+- **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem trang.
+
