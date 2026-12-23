@@ -68,7 +68,7 @@ h1 span {
   border-radius: var(--radius);
 }
 
-.huong-vi {
+.hop-phu {
   border: 2px solid var(--color-green);
   background: var(--color-green-bg);
   border-radius: var(--radius);
@@ -76,20 +76,20 @@ h1 span {
   margin-top: 20px;
 }
 
-.huong-vi h2 {
+.hop-phu h2 {
   font-size: 1.1rem;
   font-style: italic;
   color: var(--color-green);
   margin-bottom: 8px;
 }
 
-.huong-vi ul {
+.hop-phu ul {
   columns: 2;
   column-gap: 32px;
   padding-left: 20px;
 }
 
-.huong-vi li {
+.hop-phu li {
   break-inside: avoid;
 }
 
@@ -98,7 +98,7 @@ h1 span {
     grid-template-columns: 1fr;
   }
 
-  .huong-vi ul {
+  .hop-phu ul {
     columns: 1;
   }
 }
