@@ -1,17 +1,17 @@
 :root {
-    --bg: #ffffff;
-    --text: #0f172a;
-    --card: #f1f5f9;
-    --border: #e2e8f0;
-    --accent: #2563eb;
+    --nen: #ffffff;
+    --chu: #0f172a;
+    --the: #f1f5f9;
+    --vien: #e2e8f0;
+    --nhan: #2563eb;
 }
 
 body.toi {
-    --bg: #0f172a;
-    --text: #e2e8f0;
-    --card: #1e293b;
-    --border: #334155;
-    --accent: #60a5fa;
+    --nen: #0f172a;
+    --chu: #e2e8f0;
+    --the: #1e293b;
+    --vien: #334155;
+    --nhan: #60a5fa;
 }
 
 * {
@@ -22,8 +22,8 @@ body.toi {
 
 body {
     font-family: "Segoe UI", Arial, sans-serif;
-    background: var(--bg);
-    color: var(--text);
+    background: var(--nen);
+    color: var(--chu);
     min-height: 100vh;
     padding: 24px;
     transition: background 0.4s ease, color 0.4s ease;
@@ -47,7 +47,7 @@ body {
     height: 32px;
     border: none;
     border-radius: 999px;
-    background: var(--border);
+    background: var(--vien);
     cursor: pointer;
     transition: background 0.4s ease;
 }
@@ -64,7 +64,7 @@ body {
 }
 
 body.toi .cong-gat {
-    background: var(--accent);
+    background: var(--nhan);
 }
 
 body.toi .cong-gat .cham {
@@ -80,8 +80,8 @@ body.toi .cong-gat .cham {
 }
 
 .the {
-    background: var(--card);
-    border: 1px solid var(--border);
+    background: var(--the);
+    border: 1px solid var(--vien);
     border-radius: 12px;
     padding: 20px;
     transition: background 0.4s ease, border-color 0.4s ease;
@@ -89,7 +89,7 @@ body.toi .cong-gat .cham {
 
 .the h2 {
     font-size: 18px;
-    color: var(--accent);
+    color: var(--nhan);
     margin-bottom: 8px;
 }
 
@@ -99,8 +99,8 @@ body.toi .cong-gat .cham {
 }
 
 code {
-    background: var(--bg);
-    border: 1px solid var(--border);
+    background: var(--nen);
+    border: 1px solid var(--vien);
     padding: 2px 6px;
     border-radius: 4px;
     font-family: Consolas, monospace;
