@@ -67,14 +67,3 @@ h1 {
     grid-row: auto;
   }
 }
-
-@media (prefers-color-scheme: dark) {
-  body {
-    background-color: #1b1b1b;
-    color: #e6e6e6;
-  }
-
-  h1 {
-    color: #e6c34a;
-  }
-}
