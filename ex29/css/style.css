@@ -62,3 +62,19 @@ body {
   background-color: var(--warning);
   color: var(--on-warning);
 }
+
+.page-link {
+  background-color: var(--surface);
+  color: var(--primary);
+  border-color: var(--border);
+}
+.page-item.active .page-link {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: var(--on-accent);
+}
+.page-item.disabled .page-link {
+  background-color: var(--stripe);
+  color: var(--text);
+  opacity: 0.6;
+}
