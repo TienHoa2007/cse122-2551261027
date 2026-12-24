@@ -34,7 +34,7 @@ Mỗi thư mục `exXX` tương ứng với một bài tập riêng biệt, thư
 
 ## Danh sách bài tập
 
-Có 24 bài tập từ `ex01` đến `ex24`, dùng HTML, CSS và JavaScript cơ bản.
+Có 30 bài tập từ `ex01` đến `ex30`. Các bài `ex01` đến `ex24` dùng HTML, CSS và JavaScript cơ bản. Các bài `ex25` đến `ex30` dùng Bootstrap.
 
 | Bài tập | Chủ đề                      |         Xem          |
 | :-----: | --------------------------- | :------------------: |
@@ -62,6 +62,12 @@ Có 24 bài tập từ `ex01` đến `ex24`, dùng HTML, CSS và JavaScript cơ 
 | `ex22`  | Chế độ Tối / Sáng (Dark / Light) | [Ảnh](docs/ex22.png) |
 | `ex23`  | Thư viện ảnh — Hiệu ứng Hover | [Ảnh](docs/ex23.png) |
 | `ex24`  | Bảng giá khoá học             | [Ảnh](docs/ex24.png) |
+| `ex25`  | CSE.TLU Travel                | — |
+| `ex26`  | Đăng ký CLB Lập trình Web     | — |
+| `ex27`  | Danh lam thắng cảnh           | — |
+| `ex28`  | Khám phá điểm đến             | — |
+| `ex29`  | Bảng kết quả học tập          | — |
+| `ex30`  | CSE.TLU Admin                 | — |
 
 ## Minh họa kết quả
 
@@ -228,6 +234,7 @@ Nhấn vào từng mục để xem ảnh chụp màn hình.
 
 </details>
 
-## Cách xem bài tập
+<details>
+<summary>
 
 Mở trực tiếp file `index.html` trong từng thư mục bằng trình duyệt web, hoặc sử dụng extension **Live Server** trong VS Code.
