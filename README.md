@@ -67,7 +67,7 @@ Có 30 bài tập từ `ex01` đến `ex30`. Các bài `ex01` đến `ex24` dùn
 | `ex27`  | Danh lam thắng cảnh           | [Ảnh](docs/ex27.png) |
 | `ex28`  | Khám phá điểm đến             | [Ảnh](docs/ex28.png) |
 | `ex29`  | Bảng kết quả học tập          | [Ảnh](docs/ex29.png) |
-| `ex30`  | CSE.TLU Admin                 | — |
+| `ex30`  | CSE.TLU Admin                 | [Ảnh](docs/ex30.png) |
 
 ## Minh họa kết quả
 
@@ -266,6 +266,13 @@ Nhấn vào từng mục để xem ảnh chụp màn hình.
 <summary><b>Bài tập ex29 — Bảng kết quả học tập</b></summary>
 
 ![Kết quả ex29](docs/ex29.png)
+
+</details>
+
+<details>
+<summary><b>Bài tập ex30 — CSE.TLU Admin</b></summary>
+
+![Kết quả ex30](docs/ex30.png)
 
 </details>
 
