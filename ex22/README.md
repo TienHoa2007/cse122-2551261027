@@ -4,6 +4,10 @@
 
 Trang giới thiệu và minh họa tính năng chuyển đổi chế độ Tối / Sáng sử dụng biến CSS (CSS Variables), chuyển màu mượt và JavaScript.
 
+## Minh họa
+
+![Ảnh minh họa](images/page_illustration.png)
+
 ## Kỹ thuật đã dùng
 
 - **CSS Variables (`:root` và `body.toi`)**: Khai báo bộ biến màu cho chế độ sáng và ghi đè khi có class `.toi`.
