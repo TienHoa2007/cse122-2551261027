@@ -59,6 +59,7 @@ Có 21 bài tập từ `ex01` đến `ex21`, dùng HTML, CSS và JavaScript cơ 
 | `ex19`  | Mũi Né – Huyền bí và quyến rũ | [Ảnh](docs/ex19.png) |
 | `ex20`  | Hiệu ứng ảnh CSS3             | [Ảnh](docs/ex20.png) |
 | `ex21`  | Hệ thống bài tập Lập trình Web | [Ảnh](docs/ex21.png) |
+| `ex22`  | Chế độ Tối / Sáng (Dark / Light) | [Ảnh](docs/ex22.png) |
 
 ## Minh họa kết quả
 
