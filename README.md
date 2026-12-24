@@ -34,7 +34,7 @@ Mỗi thư mục `exXX` tương ứng với một bài tập riêng biệt, thư
 
 ## Danh sách bài tập
 
-Có 21 bài tập từ `ex01` đến `ex21`, dùng HTML, CSS và JavaScript cơ bản.
+Có 22 bài tập từ `ex01` đến `ex22`, dùng HTML, CSS và JavaScript cơ bản.
 
 | Bài tập | Chủ đề                      |         Xem          |
 | :-----: | --------------------------- | :------------------: |
