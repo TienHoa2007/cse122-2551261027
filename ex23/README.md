@@ -4,6 +4,10 @@
 
 Trang thư viện ảnh các địa danh nổi tiếng Việt Nam với các hiệu ứng khi di chuột (hover) bằng CSS.
 
+## Minh họa
+
+![Ảnh minh họa](images/page_illustration.png)
+
 ## Kỹ thuật đã dùng
 
 - **HTML5 (`<figure>`, `<figcaption>`)**: Nhóm ảnh và chú thích ngữ nghĩa cho từng địa danh, kết hợp `loading="lazy"` cho ảnh phía dưới.
