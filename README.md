@@ -66,7 +66,7 @@ Có 30 bài tập từ `ex01` đến `ex30`. Các bài `ex01` đến `ex24` dùn
 | `ex26`  | Đăng ký CLB Lập trình Web     | [Ảnh](docs/ex26.png) |
 | `ex27`  | Danh lam thắng cảnh           | [Ảnh](docs/ex27.png) |
 | `ex28`  | Khám phá điểm đến             | [Ảnh](docs/ex28.png) |
-| `ex29`  | Bảng kết quả học tập          | — |
+| `ex29`  | Bảng kết quả học tập          | [Ảnh](docs/ex29.png) |
 | `ex30`  | CSE.TLU Admin                 | — |
 
 ## Minh họa kết quả
@@ -259,6 +259,13 @@ Nhấn vào từng mục để xem ảnh chụp màn hình.
 <summary><b>Bài tập ex28 — Khám phá điểm đến</b></summary>
 
 ![Kết quả ex28](docs/ex28.png)
+
+</details>
+
+<details>
+<summary><b>Bài tập ex29 — Bảng kết quả học tập</b></summary>
+
+![Kết quả ex29](docs/ex29.png)
 
 </details>
 
