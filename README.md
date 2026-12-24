@@ -62,7 +62,7 @@ Có 30 bài tập từ `ex01` đến `ex30`. Các bài `ex01` đến `ex24` dùn
 | `ex22`  | Chế độ Tối / Sáng (Dark / Light) | [Ảnh](docs/ex22.png) |
 | `ex23`  | Thư viện ảnh — Hiệu ứng Hover | [Ảnh](docs/ex23.png) |
 | `ex24`  | Bảng giá khoá học             | [Ảnh](docs/ex24.png) |
-| `ex25`  | CSE.TLU Travel                | — |
+| `ex25`  | CSE.TLU Travel                | [Ảnh](docs/ex25.png) |
 | `ex26`  | Đăng ký CLB Lập trình Web     | — |
 | `ex27`  | Danh lam thắng cảnh           | — |
 | `ex28`  | Khám phá điểm đến             | — |
