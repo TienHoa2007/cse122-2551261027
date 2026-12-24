@@ -6,7 +6,7 @@ Trang minh họa các hiệu ứng ảnh sử dụng CSS3 (kết hợp JavaScrip
 
 ## Minh họa
 
-![Ảnh minh họa](images/page_illustration.jpg)
+![Ảnh minh họa](images/page_illustration.png)
 
 ## Kỹ thuật đã dùng
 
