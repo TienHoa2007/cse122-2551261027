@@ -20,7 +20,7 @@ Muốn chạy bằng web server cục bộ (cần Python 3), thực hiện:
 py -m http.server 8000
 ```
 
-Sau đó mở [http://localhost:8000/ex17/](http://localhost:8000/ex17/) trong trình duyệt. Đổi `ex17` thành thư mục bài tập muốn xem (ví dụ `ex17`). Dừng server bằng `Ctrl+C`.
+Sau đó mở [http://localhost:8000/ex18/](http://localhost:8000/ex18/) trong trình duyệt. Đổi `ex18` thành thư mục bài tập muốn xem (ví dụ `ex17`). Dừng server bằng `Ctrl+C`.
 
 ## Cấu trúc thư mục
 
