@@ -36,3 +36,14 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
   python -m http.server 5500
   ```
 - **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem trang.
+
+## Tệp chính
+
+- `index.html`: Cấu trúc trang biểu mẫu đăng ký CLB Lập trình Web.
+- `css/style.css`: Tùy chỉnh giao diện bổ sung cho Bootstrap.
+- `js/script.js`: Xử lý sự kiện và kiểm tra dữ liệu biểu mẫu.
+
+## Tác giả
+
+- **Mã sinh viên:** `2551261027`
+- **GitHub:** [TienHoa2007/cse122-2551261027](https://github.com/TienHoa2007/cse122-2551261027)
