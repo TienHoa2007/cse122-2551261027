@@ -63,7 +63,7 @@ Có 30 bài tập từ `ex01` đến `ex30`. Các bài `ex01` đến `ex24` dùn
 | `ex23`  | Thư viện ảnh — Hiệu ứng Hover | [Ảnh](docs/ex23.png) |
 | `ex24`  | Bảng giá khoá học             | [Ảnh](docs/ex24.png) |
 | `ex25`  | CSE.TLU Travel                | [Ảnh](docs/ex25.png) |
-| `ex26`  | Đăng ký CLB Lập trình Web     | — |
+| `ex26`  | Đăng ký CLB Lập trình Web     | [Ảnh](docs/ex26.png) |
 | `ex27`  | Danh lam thắng cảnh           | — |
 | `ex28`  | Khám phá điểm đến             | — |
 | `ex29`  | Bảng kết quả học tập          | — |
@@ -238,6 +238,13 @@ Nhấn vào từng mục để xem ảnh chụp màn hình.
 <summary><b>Bài tập ex25 — CSE.TLU Travel</b></summary>
 
 ![Kết quả ex25](docs/ex25.png)
+
+</details>
+
+<details>
+<summary><b>Bài tập ex26 — Đăng ký CLB Lập trình Web</b></summary>
+
+![Kết quả ex26](docs/ex26.png)
 
 </details>
 
