@@ -34,7 +34,7 @@ Mỗi thư mục `exXX` tương ứng với một bài tập riêng biệt, thư
 
 ## Danh sách bài tập
 
-Có 22 bài tập từ `ex01` đến `ex22`, dùng HTML, CSS và JavaScript cơ bản.
+Có 23 bài tập từ `ex01` đến `ex23`, dùng HTML, CSS và JavaScript cơ bản.
 
 | Bài tập | Chủ đề                      |         Xem          |
 | :-----: | --------------------------- | :------------------: |
@@ -60,6 +60,8 @@ Có 22 bài tập từ `ex01` đến `ex22`, dùng HTML, CSS và JavaScript cơ 
 | `ex20`  | Hiệu ứng ảnh CSS3             | [Ảnh](docs/ex20.png) |
 | `ex21`  | Hệ thống bài tập Lập trình Web | [Ảnh](docs/ex21.png) |
 | `ex22`  | Chế độ Tối / Sáng (Dark / Light) | [Ảnh](docs/ex22.png) |
+| `ex23`  | Thư viện ảnh — Hiệu ứng Hover | [Ảnh](docs/ex23.png) |
+| `ex23`  | Thư viện ảnh — Hiệu ứng Hover | [Ảnh](docs/ex23.png) |
 
 ## Minh họa kết quả
 
