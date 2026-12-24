@@ -64,7 +64,7 @@ Có 30 bài tập từ `ex01` đến `ex30`. Các bài `ex01` đến `ex24` dùn
 | `ex24`  | Bảng giá khoá học             | [Ảnh](docs/ex24.png) |
 | `ex25`  | CSE.TLU Travel                | [Ảnh](docs/ex25.png) |
 | `ex26`  | Đăng ký CLB Lập trình Web     | [Ảnh](docs/ex26.png) |
-| `ex27`  | Danh lam thắng cảnh           | — |
+| `ex27`  | Danh lam thắng cảnh           | [Ảnh](docs/ex27.png) |
 | `ex28`  | Khám phá điểm đến             | — |
 | `ex29`  | Bảng kết quả học tập          | — |
 | `ex30`  | CSE.TLU Admin                 | — |
@@ -245,6 +245,13 @@ Nhấn vào từng mục để xem ảnh chụp màn hình.
 <summary><b>Bài tập ex26 — Đăng ký CLB Lập trình Web</b></summary>
 
 ![Kết quả ex26](docs/ex26.png)
+
+</details>
+
+<details>
+<summary><b>Bài tập ex27 — Danh lam thắng cảnh</b></summary>
+
+![Kết quả ex27](docs/ex27.png)
 
 </details>
 
