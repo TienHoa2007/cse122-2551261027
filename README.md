@@ -212,6 +212,13 @@ Nhấn vào từng mục để xem ảnh chụp màn hình.
 
 </details>
 
+<details>
+<summary><b>Bài tập ex22 — Chế độ Tối / Sáng</b></summary>
+
+![Kết quả ex22](docs/ex22.png)
+
+</details>
+
 ## Cách xem bài tập
 
 Mở trực tiếp file `index.html` trong từng thư mục bằng trình duyệt web, hoặc sử dụng extension **Live Server** trong VS Code.
