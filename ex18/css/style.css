@@ -15,7 +15,7 @@
 }
 
 body {
-  font-family: 'Times New Roman', Times, serif;
+  font-family: 'Times New Roman', Times, system-ui, 'Segoe UI', serif;
   line-height: 1.7;
   background: var(--color-bg);
   color: var(--color-text);
@@ -54,7 +54,7 @@ h1 span {
 
 .cot-bai p:first-of-type::first-letter {
   float: left;
-  font-size: 3rem;
+  font-size: 3em;
   font-weight: 700;
   line-height: 1;
   padding-right: 8px;
@@ -69,6 +69,7 @@ h1 span {
 }
 
 .hop-phu {
+  grid-column: 1 / -1;
   border: 2px solid var(--color-green);
   background: var(--color-green-bg);
   border-radius: var(--radius);
@@ -100,5 +101,15 @@ h1 span {
 
   .hop-phu ul {
     columns: 1;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #1a1714;
+    --color-text: #e8e3dc;
+    --color-primary: #ff8a3d;
+    --color-green: #66bb6a;
+    --color-green-bg: #16241a;
   }
 }
