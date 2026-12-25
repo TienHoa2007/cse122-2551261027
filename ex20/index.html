@@ -65,13 +65,16 @@
           />
           <figcaption class="chu-nghe-thuat">Special For You</figcaption>
         </figure>
-        <p id="mo-ta-anh" class="sr-only">
+        <p id="mo-ta-anh" class="sr-only" aria-live="polite" aria-atomic="true">
           Ảnh động một bông hoa hồng đỏ trên nền tối, dùng để thử các hiệu ứng
           CSS.
         </p>
+        <p id="hieu-ung-hien-tai" class="sr-only" aria-live="polite" aria-atomic="true">
+          Hiệu ứng hiện tại: Gray
+        </p>
       </section>
 
-      <nav class="thanh-nut" aria-label="Chọn hiệu ứng cho ảnh">
+      <div class="thanh-nut" role="toolbar" aria-label="Chọn hiệu ứng cho ảnh">
         <button
           type="button"
           class="active"

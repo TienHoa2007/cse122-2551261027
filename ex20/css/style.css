@@ -155,9 +155,11 @@ main {
   --fx-blur: 3px;
 }
 .anh[data-effect='wave'] {
-  filter: url(#song) skewX(6deg);
+  filter: url(#song);
+  transform: skewX(6deg);
 }
 .anh[data-effect='mask'] {
+  /* mask: increase contrast and darken to create mask effect */
   --fx-contrast: 1.8;
   --fx-brightness: 0.85;
 }
