@@ -7,7 +7,7 @@ body {
   padding: 40px 24px;
   background-color: #ffffff;
   color: #222222;
-  font-family: 'Times New Roman', Times, serif;
+  font-family: 'Times New Roman', Times, system-ui, 'Segoe UI', serif;
 }
 
 .bai-viet {
@@ -65,5 +65,31 @@ h1 {
 
   .bai-viet img {
     grid-row: auto;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #141414;
+    color: #e6e1d8;
+  }
+
+  h1 {
+    color: #e0b84a;
+    text-shadow:
+      1px 1px 0 #2a2a2a,
+      2px 2px 4px rgba(0, 0, 0, 0.6);
+  }
+
+  .noi-dung {
+    border-color: #f39c12;
+  }
+
+  .nhan-do {
+    color: #ff6b6b;
   }
 }
