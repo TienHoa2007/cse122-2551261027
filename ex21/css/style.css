@@ -20,6 +20,8 @@
   --gap: 16px;
   --ads-gap: 14px;
   --radius: 8px;
+
+  color-scheme: light;
 }
 
 * {
@@ -184,5 +186,18 @@ img {
   .quang-cao {
     flex-direction: row;
     justify-content: center;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #121212;
+    --color-surface: #1e1e1e;
+    --color-text: #e8e8e8;
+    --color-heading: #ff8a80;
+    --color-border: #333333;
+    --color-highlight: #4a3c10;
+    --color-highlight-text: #ffe082;
+    color-scheme: dark;
   }
 }
